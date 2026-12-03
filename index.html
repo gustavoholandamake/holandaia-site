@@ -110,6 +110,20 @@
   .aparte{font-size:14px;color:#C9C4E4;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:20px}
   .preco .lead{color:#C9C4E4}
 
+
+  .planos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+  .plano{position:relative;background:var(--anil-2);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column}
+  .plano h3{color:#fff;margin-bottom:2px}
+  .plano .qtd{color:#C9C4E4;font-size:15px}
+  .plano .valor{font-family:Fraunces,Georgia,serif;font-size:40px;color:#fff;line-height:1;margin:18px 0 6px}
+  .plano .pl{color:#C9C4E4;font-size:14px;margin-bottom:22px}
+  .plano .btn{margin-top:auto;width:100%}
+  .plano.destaque{border:2px solid var(--cobre)}
+  .selo{position:absolute;top:-12px;left:22px;background:var(--cobre);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px}
+  .inclui{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px;margin-top:32px;color:#E9E6F5}
+  .inclui li::before{content:"✓  ";color:#E3A272;font-weight:700}
+  .preco .aparte{font-size:14px;color:#C9C4E4;margin-top:20px;max-width:760px}
+
   /* faq */
   .faq{max-width:780px}
   details{border-bottom:1px solid var(--linha);padding:18px 0}
@@ -133,6 +147,7 @@
     .passos{grid-template-columns:1fr 1fr}
     .grade{grid-template-columns:1fr 1fr}
     .faixa ul{grid-template-columns:1fr 1fr}
+    .planos{grid-template-columns:1fr 1fr}
   }
   @media (max-width:600px){
     section{padding:60px 0}
@@ -140,7 +155,7 @@
     .topo nav a.l{display:none}
     .passos,.grade{grid-template-columns:1fr}
     .ctas .btn{width:100%}
-    .valor{font-size:44px}
+    .planos,.inclui{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -151,7 +166,7 @@
     <a class="marca" href="#">Holanda <span>IA</span></a>
     <nav>
       <a class="l" href="#como-funciona">Como funciona</a>
-      <a class="l" href="#preco">Preço</a>
+      <a class="l" href="#preco">Planos</a>
       <a class="l" href="#duvidas">Dúvidas</a>
       <a class="l" href="https://app.holandaia.com.br/admin/painel/crm/login">Entrar</a>
       <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar conta</a>
@@ -170,7 +185,7 @@
           <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
           <a class="btn btn-linha" href="#como-funciona">Ver como funciona</a>
         </div>
-        <p class="nota">R$ 200 por mês + R$ 5 por lead novo · sem fidelidade · Pix, cartão ou boleto</p>
+        <p class="nota">Planos a partir de R$ 500 por mês · sem fidelidade · Pix, cartão ou boleto</p>
       </div>
 
       <div>
@@ -266,24 +281,48 @@
   </section>
 
   <section class="preco" id="preco">
-    <div class="wrap preco-grid">
-      <div>
-        <span class="kicker">Preço</span>
-        <h2>Você paga conforme usa.</h2>
-        <p class="lead">Uma mensalidade baixa e um valor por lead novo que chega no mês. Você paga o mês para começar, sem fidelidade. Se não fizer sentido para você, cancele pela própria tela da assinatura.</p>
+    <div class="wrap">
+      <span class="kicker">Planos</span>
+      <h2>Você paga conforme usa.</h2>
+      <p class="lead">Escolha quantos leads novos quer por mês. Se acabar, liberamos +50 leads automático no preço do seu plano. Sem fidelidade, e dá para trocar de plano quando quiser.</p>
+      <div class="planos">
+        <div class="plano">
+          <h3>Essencial</h3>
+          <p class="qtd">100 leads/mês</p>
+          <div class="valor">R$ 500</div>
+          <p class="pl">R$ 5,00 por lead</p>
+          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+        </div>
+        <div class="plano destaque">
+          <span class="selo">Recomendado</span>
+          <h3>Profissional</h3>
+          <p class="qtd">300 leads/mês</p>
+          <div class="valor">R$ 1.350</div>
+          <p class="pl">R$ 4,50 por lead</p>
+          <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+        </div>
+        <div class="plano">
+          <h3>Avançado</h3>
+          <p class="qtd">500 leads/mês</p>
+          <div class="valor">R$ 2.000</div>
+          <p class="pl">R$ 4,00 por lead</p>
+          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+        </div>
+        <div class="plano">
+          <h3>Elite</h3>
+          <p class="qtd">1.000 leads/mês</p>
+          <div class="valor">R$ 3.500</div>
+          <p class="pl">R$ 3,50 por lead</p>
+          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+        </div>
       </div>
-      <div class="cartao">
-        <div class="valor">R$ 200 <small>por mês</small></div>
-        <p style="font-size:18px;color:#fff;margin-top:8px">+ R$ 5 por lead novo no mês</p>
-        <ul>
-          <li>IA atendendo no seu WhatsApp, em seu nome</li>
-          <li>Cotação, acompanhamento, documentos e vistoria</li>
-          <li>CRM, fila do dia e captação de rua</li>
-          <li>Seus áudios e vídeo nas etapas certas</li>
-        </ul>
-        <a class="btn btn-cobre" style="width:100%" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
-        <p class="aparte">Lead novo é o contato que entra no seu CRM naquele mês. Acompanhamento, reativação e as conversas seguintes do mesmo lead não são cobrados de novo.</p>
-      </div>
+      <ul class="inclui">
+        <li>IA atendendo no seu WhatsApp, em seu nome</li>
+        <li>Cotação, acompanhamento, documentos e vistoria</li>
+        <li>CRM, fila do dia e captação de rua</li>
+        <li>Seus áudios e vídeo nas etapas certas</li>
+      </ul>
+      <p class="aparte">Lead novo é o contato que entra no seu CRM no mês. Acompanhamento, reativação e as conversas seguintes do mesmo lead não contam de novo. Leads não usados não acumulam.</p>
     </div>
   </section>
 
@@ -307,6 +346,10 @@
         <details>
           <summary>O que conta como lead novo?</summary>
           <p>O contato que entra no seu CRM naquele mês, pelo WhatsApp ou pela captação de rua. Acompanhamento, reativação e as conversas seguintes do mesmo lead não são cobrados de novo.</p>
+        </details>
+        <details>
+          <summary>E se os leads do mês acabarem?</summary>
+          <p>Liberamos +50 leads automático, no preço por lead do seu plano. Com cartão salvo, a cobrança é na hora. Com Pix ou boleto, você tem 3 dias para pagar e a IA segue atendendo. Se quiser, troque para um plano maior: vale na hora, pagando só a diferença.</p>
         </details>
         <details>
           <summary>Posso assumir uma conversa?</summary>
