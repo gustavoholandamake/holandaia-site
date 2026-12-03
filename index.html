@@ -3,11 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Holanda IA — Do primeiro oi à vistoria</title>
-<meta name="description" content="IA que atende seus leads no WhatsApp em seu nome, 24 horas: cotação, acompanhamento, documentos e vistoria. Feita para consultores da APVS.">
+<title>Holanda IA · Atendimento com IA no WhatsApp para consultores APVS</title>
+<meta name="description" content="IA que atende seus leads da APVS no WhatsApp, em seu nome, 24h: cotação, acompanhamento, documentos e vistoria. Planos a partir de R$ 500.">
+<link rel="canonical" href="https://holandaia.com.br/">
 <meta property="og:title" content="Holanda IA — Do primeiro oi à vistoria">
 <meta property="og:description" content="IA que atende seus leads no WhatsApp em seu nome, 24 horas. Feita para consultores da APVS.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://holandaia.com.br/">
+<meta property="og:site_name" content="Holanda IA">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://holandaia.com.br/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Holanda IA · Do primeiro oi à vistoria · Para consultores da APVS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://holandaia.com.br/og.png">
+<meta name="theme-color" content="#2A2452">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
@@ -26,11 +39,11 @@
   h1{font-size:clamp(36px,6vw,60px);letter-spacing:-.01em}
   h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
   h3{font-size:21px;margin-bottom:6px}
-  .kicker{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cobre)}
+  .kicker{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8F552B}
   .lead{font-size:clamp(17px,2vw,20px);color:var(--suave);max-width:640px}
   .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:10px;font-weight:600;text-decoration:none;transition:background .15s}
-  .btn-cobre{background:var(--cobre);color:#fff}
-  .btn-cobre:hover{background:var(--cobre-2)}
+  .btn-cobre{background:var(--cobre-2);color:#fff}
+  .btn-cobre:hover{background:#86502A}
   .btn-linha{border:1.5px solid var(--anil);color:var(--anil)}
   .btn-linha:hover{background:var(--creme-2)}
   .btn-claro{border:1.5px solid rgba(255,255,255,.5);color:#fff}
@@ -124,7 +137,14 @@
   .inclui li::before{content:"✓  ";color:#E3A272;font-weight:700}
   .preco .aparte{font-size:14px;color:#C9C4E4;margin-top:20px;max-width:760px}
 
-  .ajuda{margin-top:10px;font-size:15px;opacity:.8}
+  .ajuda{margin-top:10px;font-size:15px;color:var(--suave)}
+  .pular{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--anil);color:#fff;padding:10px 16px;border-radius:8px}
+  .pular:focus{left:12px}
+  a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--cobre);outline-offset:3px;border-radius:6px}
+  .topo nav a.l{display:inline-flex;align-items:center;min-height:44px}
+  summary{min-height:44px;align-items:center}
+  footer a{display:inline-flex;align-items:center;min-height:44px}
+  .ctas-meio{margin-top:32px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
   /* faq */
   .faq{max-width:780px}
   details{border-bottom:1px solid var(--linha);padding:18px 0}
@@ -154,7 +174,7 @@
     section{padding:60px 0}
     .hero{padding:44px 0 48px}
     .topo nav a.l{display:none}
-    .topo nav a.l.entrar{display:inline}
+    .topo nav a.l.entrar{display:inline-flex}
     .passos,.grade{grid-template-columns:1fr}
     .ctas .btn{width:100%}
     .planos,.inclui{grid-template-columns:1fr}
@@ -176,22 +196,23 @@
   </div>
 </header>
 
-<main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<main id="conteudo">
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
         <span class="kicker">Para consultores da APVS</span>
         <h1>Do primeiro oi à vistoria.</h1>
-        <p class="lead">Uma IA que atende seus leads no WhatsApp, em seu nome, a qualquer hora. Ela cota, acompanha nos dias seguintes, recebe os documentos e libera o link de vistoria. Você entra quando faz diferença.</p>
+        <p class="lead">Uma IA que atende seus leads no WhatsApp, em seu nome, 24 horas: cota, acompanha, recebe os documentos e envia o link de vistoria. Você entra quando faz diferença.</p>
         <div class="ctas">
-          <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
+          <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se</a>
           <a class="btn btn-linha" href="#como-funciona">Ver como funciona</a>
         </div>
         <p class="nota">Planos a partir de R$ 500 por mês · sem fidelidade · Pix, cartão ou boleto</p>
       </div>
 
       <div>
-        <div class="fone" aria-label="Exemplo de conversa no WhatsApp">
+        <div class="fone" role="img" aria-label="Exemplo de conversa da IA no WhatsApp: o lead pede uma cotação, a IA pede a placa e envia a cotação com um áudio.">
           <div class="fone-topo">
             <div class="avatar">M</div>
             <div>Marcos · APVS<small>online</small></div>
@@ -243,6 +264,10 @@
           <p>Quando o cliente quer fechar, ela pede e confere CNH, documento do veículo, comprovante e e-mail, e envia o link de vistoria.</p>
         </div>
       </div>
+      <div class="ctas ctas-meio">
+        <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se</a>
+        <p class="nota">A partir de R$ 500 por mês · sem fidelidade</p>
+      </div>
     </div>
   </section>
 
@@ -278,6 +303,7 @@
         <p>Entrada com código no seu WhatsApp quando o acesso é de um aparelho novo.</p>
         <p>Cópia diária dos seus dados.</p>
         <p>Seus leads são só seus: cada consultor vê apenas a própria carteira.</p>
+        <p>Você baixa seus leads em planilha quando quiser e pode pedir a exclusão dos seus dados a qualquer momento, como prevê a LGPD.</p>
       </div>
     </div>
   </section>
@@ -347,6 +373,18 @@
           <p>Você conecta o número que vai atender os clientes depois de criar a conta. O WhatsApp que você informa no cadastro serve só para o código de segurança e os avisos da conta.</p>
         </details>
         <details>
+          <summary>Preciso de um número de WhatsApp só para isso?</summary>
+          <p>Recomendamos. A IA responde todo contato novo que chega no número conectado, então o ideal é um WhatsApp só de vendas, separado do pessoal. Pode ser o número de vendas que você já usa.</p>
+        </details>
+        <details>
+          <summary>Em quanto tempo começo?</summary>
+          <p>O cadastro leva 2 minutos. Depois do pagamento, preparamos o seu WhatsApp e avisamos você. Aí é só conectar o número, que leva 1 minuto, e gravar os seus áudios.</p>
+        </details>
+        <details>
+          <summary>E se a IA errar com um cliente?</summary>
+          <p>Você vê todas as conversas no painel, pode pausar a IA em qualquer lead e assumir na hora. Se algo foge do roteiro, como carro zero ou link de vistoria travado, o lead aparece na sua fila do dia.</p>
+        </details>
+        <details>
           <summary>O que conta como lead novo?</summary>
           <p>O contato que entra no seu CRM naquele mês, pelo WhatsApp ou pela captação de rua. Acompanhamento, reativação e as conversas seguintes do mesmo lead não são cobrados de novo.</p>
         </details>
@@ -382,7 +420,7 @@
     <div class="wrap">
       <h2>Comece hoje.</h2>
       <p class="lead">Crie a conta em 2 minutos, conecte seu WhatsApp e grave seus áudios. A IA começa a atender por você.</p>
-      <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
+      <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se</a>
     </div>
   </section>
 </main>
