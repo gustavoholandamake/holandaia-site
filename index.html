@@ -124,6 +124,7 @@
   .inclui li::before{content:"✓  ";color:#E3A272;font-weight:700}
   .preco .aparte{font-size:14px;color:#C9C4E4;margin-top:20px;max-width:760px}
 
+  .ajuda{margin-top:10px;font-size:15px;opacity:.8}
   /* faq */
   .faq{max-width:780px}
   details{border-bottom:1px solid var(--linha);padding:18px 0}
@@ -284,14 +285,15 @@
     <div class="wrap">
       <span class="kicker">Planos</span>
       <h2>Você paga conforme usa.</h2>
-      <p class="lead">Escolha quantos leads novos quer por mês. Se acabar, liberamos +50 leads automático no preço do seu plano. Sem fidelidade, e dá para trocar de plano quando quiser.</p>
+      <p class="lead">Escolha quantos leads novos quer por mês. Se acabar, liberamos +50 leads automaticamente, cobrados à parte no preço por lead do seu plano (ex.: R$ 225 no Profissional). Sem fidelidade, e dá para trocar de plano quando quiser.</p>
+      <p class="ajuda">Quantos leads novos você recebe por mês? Até 100: Essencial. Até 300: Profissional. Até 500: Avançado. Até 1.000: Elite.</p>
       <div class="planos">
         <div class="plano">
           <h3>Essencial</h3>
           <p class="qtd">100 leads/mês</p>
           <div class="valor">R$ 500</div>
           <p class="pl">R$ 5,00 por lead</p>
-          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=essencial">Começar</a>
         </div>
         <div class="plano destaque">
           <span class="selo">Recomendado</span>
@@ -299,21 +301,21 @@
           <p class="qtd">300 leads/mês</p>
           <div class="valor">R$ 1.350</div>
           <p class="pl">R$ 4,50 por lead</p>
-          <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+          <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=profissional">Começar</a>
         </div>
         <div class="plano">
           <h3>Avançado</h3>
           <p class="qtd">500 leads/mês</p>
           <div class="valor">R$ 2.000</div>
           <p class="pl">R$ 4,00 por lead</p>
-          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=avancado">Começar</a>
         </div>
         <div class="plano">
           <h3>Elite</h3>
           <p class="qtd">1.000 leads/mês</p>
           <div class="valor">R$ 3.500</div>
           <p class="pl">R$ 3,50 por lead</p>
-          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Começar</a>
+          <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=elite">Começar</a>
         </div>
       </div>
       <ul class="inclui">
@@ -349,7 +351,11 @@
         </details>
         <details>
           <summary>E se os leads do mês acabarem?</summary>
-          <p>Liberamos +50 leads automático, no preço por lead do seu plano. Com cartão salvo, a cobrança é na hora. Com Pix ou boleto, você tem 3 dias para pagar e a IA segue atendendo. Se quiser, troque para um plano maior: vale na hora, pagando só a diferença.</p>
+          <p>Liberamos +50 leads automaticamente, cobrados à parte no preço por lead do seu plano (ex.: R$ 250 no Essencial, R$ 225 no Profissional). Antes disso, você recebe um aviso no WhatsApp quando usar 80% e 100% dos leads. Com cartão salvo, a cobrança é na hora. Com Pix ou boleto, você tem 3 dias para pagar e a IA segue atendendo. Se quiser, troque para um plano maior: vale na hora, pagando só a diferença.</p>
+        </details>
+        <details>
+          <summary>Número repetido ou errado conta como lead?</summary>
+          <p>O mesmo número conta uma vez só: se ele voltar a falar com você, não é cobrado de novo. Na captação de rua, número sem WhatsApp é recusado antes de virar lead.</p>
         </details>
         <details>
           <summary>Posso assumir uma conversa?</summary>
@@ -358,6 +364,10 @@
         <details>
           <summary>Tem fidelidade? Como cancelo?</summary>
           <p>Não tem fidelidade. Você cancela pela tela Minha assinatura e continua com acesso até o fim do período já pago.</p>
+        </details>
+        <details>
+          <summary>O que acontece com meus leads se eu cancelar?</summary>
+          <p>Nada é apagado na hora. Até o fim do período já pago, você continua entrando e pode baixar seus leads em planilha. Depois disso, eles ficam guardados por mais 90 dias: nesse prazo, é só pedir a reativação e continuar de onde parou.</p>
         </details>
         <details>
           <summary>Como pago?</summary>
