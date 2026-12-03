@@ -122,6 +122,8 @@
   .cartao li::before{content:"✓";color:#E3A272;font-weight:700}
   .aparte{font-size:14px;color:#C9C4E4;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:20px}
   .preco .lead{color:#C9C4E4}
+  .preco .ajuda{color:#C9C4E4}
+  .preco .kicker{color:#E0A574}
 
 
   .planos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
@@ -222,7 +224,7 @@
           <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se</a>
           <a class="btn btn-linha" href="#como-funciona">Ver como funciona</a>
         </div>
-        <p class="nota">Planos a partir de R$ 500 por mês · sem fidelidade · Pix, cartão ou boleto</p>
+        <p class="nota"><b>Você traz os contatos. A IA atende.</b><br>Planos a partir de R$ 500 por mês · sem fidelidade · Pix, cartão ou boleto</p>
       </div>
 
       <div>
@@ -325,37 +327,37 @@
   <section class="preco" id="preco">
     <div class="wrap">
       <span class="kicker">Planos</span>
-      <h2>Você paga conforme usa.</h2>
-      <p class="lead">Escolha quantos leads novos quer por mês. Se acabar, liberamos +50 leads automaticamente, cobrados à parte no preço por lead do seu plano (ex.: R$ 225 no Profissional). Sem fidelidade, e dá para trocar de plano quando quiser.</p>
-      <p class="ajuda">Quantos leads novos você recebe por mês? Até 100: Essencial. Até 300: Profissional. Até 500: Avançado. Até 1.000: Elite.</p>
+      <h2>Você traz os contatos. A IA atende.</h2>
+      <p class="lead">Escolha quantos contatos novos a IA atende por mês. Os contatos são seus: dos seus anúncios, indicações e captação de rua. Se acabar, liberamos +50 automaticamente, cobrados à parte no preço por contato do seu plano (ex.: R$ 225 no Profissional). Sem fidelidade, e dá para trocar de plano quando quiser.</p>
+      <p class="ajuda">Quantas pessoas novas falam com você por mês? Até 100: Essencial. Até 300: Profissional. Até 500: Avançado. Até 1.000: Elite. Na dúvida, comece menor: dá para subir na hora.</p>
       <div class="planos">
         <div class="plano">
           <h3>Essencial</h3>
-          <p class="qtd">100 leads/mês</p>
+          <p class="qtd">100 contatos atendidos/mês</p>
           <div class="valor">R$ 500</div>
-          <p class="pl">R$ 5,00 por lead</p>
+          <p class="pl">R$ 5,00 por contato</p>
           <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=essencial">Começar</a>
         </div>
         <div class="plano destaque">
           <span class="selo">Recomendado</span>
           <h3>Profissional</h3>
-          <p class="qtd">300 leads/mês</p>
+          <p class="qtd">300 contatos atendidos/mês</p>
           <div class="valor">R$ 1.350</div>
-          <p class="pl">R$ 4,50 por lead</p>
+          <p class="pl">R$ 4,50 por contato</p>
           <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=profissional">Começar</a>
         </div>
         <div class="plano">
           <h3>Avançado</h3>
-          <p class="qtd">500 leads/mês</p>
+          <p class="qtd">500 contatos atendidos/mês</p>
           <div class="valor">R$ 2.000</div>
-          <p class="pl">R$ 4,00 por lead</p>
+          <p class="pl">R$ 4,00 por contato</p>
           <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=avancado">Começar</a>
         </div>
         <div class="plano">
           <h3>Elite</h3>
-          <p class="qtd">1.000 leads/mês</p>
+          <p class="qtd">1.000 contatos atendidos/mês</p>
           <div class="valor">R$ 3.500</div>
-          <p class="pl">R$ 3,50 por lead</p>
+          <p class="pl">R$ 3,50 por contato</p>
           <a class="btn btn-claro" href="https://app.holandaia.com.br/admin/painel/crm/cadastro?plano=elite">Começar</a>
         </div>
       </div>
@@ -365,7 +367,7 @@
         <li>CRM, fila do dia e captação de rua</li>
         <li>Seus áudios e vídeo nas etapas certas</li>
       </ul>
-      <p class="aparte">Lead novo é o contato que entra no seu CRM no mês. Acompanhamento, reativação e as conversas seguintes do mesmo lead não contam de novo. Leads não usados não acumulam.</p>
+      <p class="aparte">Conta cada contato novo que a IA atende no mês, pelo seu WhatsApp ou pela captação de rua. O mesmo número conta uma vez só: acompanhamento, retorno e reativação não contam de novo. Contatos não usados não acumulam. A Holanda IA não vende nem gera contatos.</p>
     </div>
   </section>
 
@@ -411,16 +413,20 @@
           <p>Você vê todas as conversas no painel, pode pausar a IA em qualquer lead e assumir na hora. Se algo foge do roteiro, como carro zero ou link de vistoria travado, o lead aparece na sua fila do dia.</p>
         </details>
         <details>
-          <summary>O que conta como lead novo?</summary>
-          <p>O contato que entra no seu CRM naquele mês, pelo WhatsApp ou pela captação de rua. Acompanhamento, reativação e as conversas seguintes do mesmo lead não são cobrados de novo.</p>
+          <summary>Vocês vendem leads?</summary>
+          <p>Não. A Holanda IA não vende nem gera contatos. Você traz os seus, dos seus anúncios, indicações e captação de rua, e a IA atende no WhatsApp em seu nome até a vistoria.</p>
         </details>
         <details>
-          <summary>E se os leads do mês acabarem?</summary>
-          <p>Liberamos +50 leads automaticamente, cobrados à parte no preço por lead do seu plano (ex.: R$ 250 no Essencial, R$ 225 no Profissional). Antes disso, você recebe um aviso no WhatsApp quando usar 80% e 100% dos leads. Com cartão salvo, a cobrança é na hora. Com Pix ou boleto, você tem 3 dias para pagar e a IA segue atendendo. Se quiser, troque para um plano maior: vale na hora, pagando só a diferença.</p>
+          <summary>O que conta como contato atendido?</summary>
+          <p>Cada pessoa nova que a IA atende no mês, seja quem chamou no seu WhatsApp ou quem você cadastrou na captação de rua. O mesmo número conta uma vez só, não importa quantas mensagens troquem. Acompanhamento, retorno e reativação desse contato não contam de novo.</p>
         </details>
         <details>
-          <summary>Número repetido ou errado conta como lead?</summary>
-          <p>O mesmo número conta uma vez só: se ele voltar a falar com você, não é cobrado de novo. Na captação de rua, número sem WhatsApp é recusado antes de virar lead.</p>
+          <summary>E se os contatos do mês acabarem?</summary>
+          <p>Liberamos +50 contatos automaticamente, cobrados à parte no preço por contato do seu plano (ex.: R$ 250 no Essencial, R$ 225 no Profissional). Antes disso, você recebe um aviso no WhatsApp quando usar 80% e 100% dos contatos do mês. Com cartão salvo, a cobrança é na hora. Com Pix ou boleto, você tem 3 dias para pagar e a IA segue atendendo. Se quiser, troque para um plano maior: vale na hora, pagando só a diferença.</p>
+        </details>
+        <details>
+          <summary>Número repetido ou errado conta?</summary>
+          <p>O mesmo número conta uma vez só: se ele voltar a falar com você, não é cobrado de novo. Na captação de rua, número sem WhatsApp é recusado antes de ser atendido.</p>
         </details>
         <details>
           <summary>Posso assumir uma conversa?</summary>
