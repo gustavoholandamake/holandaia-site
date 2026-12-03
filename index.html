@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holanda IA — Do primeiro oi à vistoria</title>
+<meta name="description" content="IA que atende seus leads no WhatsApp em seu nome, 24 horas: cotação, acompanhamento, documentos e vistoria. Feita para consultores da APVS.">
+<meta property="og:title" content="Holanda IA — Do primeiro oi à vistoria">
+<meta property="og:description" content="IA que atende seus leads no WhatsApp em seu nome, 24 horas. Feita para consultores da APVS.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A2452'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23F4F1EA' text-anchor='middle'%3EHI%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --creme:#F4F1EA; --creme-2:#EBE6DA; --anil:#2A2452; --anil-2:#3A3370; --cobre:#B9733F; --cobre-2:#9E5F31;
+    --tinta:#1E1B2E; --suave:#5B5770; --linha:#DDD6C8; --branco:#FFFFFF; --verde:#2F7A55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--creme);color:var(--tinta);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.15;color:var(--anil)}
+  h1{font-size:clamp(36px,6vw,60px);letter-spacing:-.01em}
+  h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+  h3{font-size:21px;margin-bottom:6px}
+  .kicker{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cobre)}
+  .lead{font-size:clamp(17px,2vw,20px);color:var(--suave);max-width:640px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:10px;font-weight:600;text-decoration:none;transition:background .15s}
+  .btn-cobre{background:var(--cobre);color:#fff}
+  .btn-cobre:hover{background:var(--cobre-2)}
+  .btn-linha{border:1.5px solid var(--anil);color:var(--anil)}
+  .btn-linha:hover{background:var(--creme-2)}
+  .btn-claro{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-claro:hover{background:rgba(255,255,255,.08)}
+  section{padding:84px 0}
+
+  /* topo */
+  header{position:sticky;top:0;z-index:10;background:rgba(244,241,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+  .topo{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .marca{font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--anil);text-decoration:none}
+  .marca span{color:var(--cobre)}
+  .topo nav{display:flex;gap:22px;align-items:center;font-size:15px}
+  .topo nav a.l{text-decoration:none;color:var(--suave)}
+  .topo nav a.l:hover{color:var(--anil)}
+  .topo .btn{min-height:40px;padding:8px 16px}
+
+  /* hero */
+  .hero{padding:72px 0 64px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .hero h1{margin:14px 0 18px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 14px}
+  .nota{font-size:14px;color:var(--suave)}
+
+  /* celular de exemplo */
+  .fone{background:var(--anil);border-radius:28px;padding:14px;box-shadow:0 30px 60px -30px rgba(42,36,82,.55);max-width:380px;margin-left:auto}
+  .fone-topo{display:flex;align-items:center;gap:10px;color:#fff;padding:6px 8px 12px}
+  .avatar{width:36px;height:36px;border-radius:50%;background:var(--cobre);display:grid;place-items:center;font-weight:700;font-size:14px}
+  .fone-topo small{display:block;opacity:.7;font-size:12px}
+  .chat{background:#EFE9DD;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45}
+  .msg{max-width:86%;padding:8px 11px;border-radius:12px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+  .msg.lead{background:#fff;align-self:flex-start;border-top-left-radius:4px}
+  .msg.ia{background:#DCF0D6;align-self:flex-end;border-top-right-radius:4px}
+  .msg .h{display:block;text-align:right;font-size:11px;color:#6b7a6b;margin-top:2px}
+  .audio{display:flex;align-items:center;gap:8px}
+  .audio i{width:26px;height:26px;border-radius:50%;background:var(--verde);display:inline-block;position:relative}
+  .audio i::after{content:"";position:absolute;left:10px;top:8px;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+  .onda{flex:1;height:18px;background:repeating-linear-gradient(90deg,#6b8f6b 0 2px,transparent 2px 5px);opacity:.6;border-radius:3px}
+  .exemplo{font-size:12px;color:rgba(255,255,255,.65);text-align:center;margin-top:10px}
+
+  /* faixa */
+  .faixa{background:var(--anil);color:#E9E6F5;padding:28px 0}
+  .faixa ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .faixa li{font-size:15px}
+  .faixa b{display:block;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:20px;color:#fff}
+
+  /* passos */
+  .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:p}
+  .passo{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:24px}
+  .passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--creme-2);color:var(--anil);font-family:Fraunces,Georgia,serif;font-size:18px;margin-bottom:14px}
+  .passo p{color:var(--suave);font-size:15px}
+
+  /* recursos */
+  .claro{background:var(--branco);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+  .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 32px;margin-top:40px}
+  .item{border-top:2px solid var(--cobre);padding-top:16px}
+  .item p{color:var(--suave);font-size:15px}
+
+  /* controle */
+  .dois{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .lista{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:8px}
+  .lista li{display:flex;gap:12px;align-items:flex-start}
+  .lista li::before{content:"✓";color:var(--cobre);font-weight:700;flex:none;margin-top:1px}
+  .caixa{background:var(--creme-2);border-radius:16px;padding:28px}
+  .caixa h3{margin-bottom:10px}
+  .caixa p{color:var(--suave);font-size:15px;margin-bottom:10px}
+
+  /* preço */
+  .preco{background:var(--anil);color:#E9E6F5}
+  .preco h2{color:#fff}
+  .preco-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .cartao{background:var(--anil-2);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:32px}
+  .valor{font-family:Fraunces,Georgia,serif;font-size:52px;color:#fff;line-height:1}
+  .valor small{font-family:inherit;font-size:18px;color:#C9C4E4}
+  .cartao ul{list-style:none;margin:22px 0 26px;display:flex;flex-direction:column;gap:10px}
+  .cartao li{display:flex;gap:10px}
+  .cartao li::before{content:"✓";color:#E3A272;font-weight:700}
+  .aparte{font-size:14px;color:#C9C4E4;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:20px}
+  .preco .lead{color:#C9C4E4}
+
+  /* faq */
+  .faq{max-width:780px}
+  details{border-bottom:1px solid var(--linha);padding:18px 0}
+  summary{cursor:pointer;font-weight:600;color:var(--anil);font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;line-height:1;color:var(--cobre)}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--suave);margin-top:10px}
+
+  /* final */
+  .final{text-align:center}
+  .final .lead{margin:0 auto 28px}
+  footer{border-top:1px solid var(--linha);padding:28px 0;font-size:14px;color:var(--suave)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{text-decoration:none}
+  footer a:hover{color:var(--anil)}
+
+  @media (max-width:900px){
+    .hero-grid,.dois,.preco-grid{grid-template-columns:1fr;gap:40px}
+    .fone{margin:0 auto}
+    .passos{grid-template-columns:1fr 1fr}
+    .grade{grid-template-columns:1fr 1fr}
+    .faixa ul{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:600px){
+    section{padding:60px 0}
+    .hero{padding:44px 0 48px}
+    .topo nav a.l{display:none}
+    .passos,.grade{grid-template-columns:1fr}
+    .ctas .btn{width:100%}
+    .valor{font-size:44px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#">Holanda <span>IA</span></a>
+    <nav>
+      <a class="l" href="#como-funciona">Como funciona</a>
+      <a class="l" href="#preco">Preço</a>
+      <a class="l" href="#duvidas">Dúvidas</a>
+      <a class="l" href="https://app.holandaia.com.br/admin/painel/crm/login">Entrar</a>
+      <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar conta</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Para consultores da APVS</span>
+        <h1>Do primeiro oi à vistoria.</h1>
+        <p class="lead">Uma IA que atende seus leads no WhatsApp, em seu nome, a qualquer hora. Ela cota, acompanha nos dias seguintes, recebe os documentos e libera o link de vistoria. Você entra quando faz diferença.</p>
+        <div class="ctas">
+          <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
+          <a class="btn btn-linha" href="#como-funciona">Ver como funciona</a>
+        </div>
+        <p class="nota">R$ 1.000 por mês · sem fidelidade · Pix, cartão ou boleto</p>
+      </div>
+
+      <div>
+        <div class="fone" aria-label="Exemplo de conversa no WhatsApp">
+          <div class="fone-topo">
+            <div class="avatar">M</div>
+            <div>Marcos · APVS<small>online</small></div>
+          </div>
+          <div class="chat">
+            <div class="msg lead">Boa noite, quero uma cotação<span class="h">22:47</span></div>
+            <div class="msg ia">Boa noite! Aqui é o Marcos da APVS 😃 Me passa a placa do seu veículo que eu já te mando os valores.<span class="h">22:47</span></div>
+            <div class="msg lead">ABC1D23<span class="h">22:48</span></div>
+            <div class="msg ia">Pronto! Segue a cotação do seu carro, com a adesão e a parcela mensal.<span class="h">22:49</span></div>
+            <div class="msg ia audio"><i></i><span class="onda"></span><span class="h">1:12</span></div>
+          </div>
+          <p class="exemplo">Exemplo ilustrativo. A IA usa o seu nome e os seus áudios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa">
+    <div class="wrap">
+      <ul>
+        <li><b>24 horas</b>atende à noite, no fim de semana e no feriado</li>
+        <li><b>Cotação na conversa</b>valores reais da APVS, Brasil e Truck</li>
+        <li><b>Acompanhamento</b>retoma o lead nos dias seguintes</li>
+        <li><b>Até a vistoria</b>documentos conferidos e link enviado</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <span class="kicker">Como funciona</span>
+      <h2>A IA faz o caminho que você já faz, sem esquecer ninguém.</h2>
+      <p class="lead">Um roteiro comercial testado com leads reais da APVS: abordagem, cotação, acompanhamento e fechamento.</p>
+      <div class="passos">
+        <div class="passo">
+          <h3>O lead chama</h3>
+          <p>A IA responde na hora, se apresenta com o seu nome e pede a placa. Sem placa ou com carro zero, ela segue o roteiro certo para cada caso.</p>
+        </div>
+        <div class="passo">
+          <h3>A cotação sai na conversa</h3>
+          <p>Com a placa, ela busca o veículo e manda a cotação com adesão, parcela e franquia, acompanhada do seu áudio.</p>
+        </div>
+        <div class="passo">
+          <h3>Ela acompanha</h3>
+          <p>Nos dias seguintes, retoma quem não respondeu, um passo por dia, com condição de adesão, datas e o seu áudio de cada etapa.</p>
+        </div>
+        <div class="passo">
+          <h3>Fecha e libera a vistoria</h3>
+          <p>Quando o cliente quer fechar, ela pede e confere CNH, documento do veículo, comprovante e e-mail, e envia o link de vistoria.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="claro">
+    <div class="wrap">
+      <span class="kicker">O que vem junto</span>
+      <h2>Tudo num lugar só.</h2>
+      <div class="grade">
+        <div class="item"><h3>CRM com funil</h3><p>Cada lead na etapa em que está, com a conversa inteira, notas e histórico.</p></div>
+        <div class="item"><h3>Fila do dia</h3><p>Mostra só o que precisa de você: cliente esperando com a IA pausada, carro zero, link travado. O resto a IA conduz.</p></div>
+        <div class="item"><h3>Captação de rua</h3><p>Um formulário seu, no celular ou por link: preencheu o WhatsApp e a placa, a cotação chega no WhatsApp do cliente.</p></div>
+        <div class="item"><h3>Seus áudios e vídeo</h3><p>Você grava uma vez e a IA manda o áudio certo em cada etapa. O cliente ouve você.</p></div>
+        <div class="item"><h3>Documentos conferidos</h3><p>Leitura automática da CNH, do documento do veículo e do comprovante, inclusive quando o dono do veículo é outra pessoa.</p></div>
+        <div class="item"><h3>Parcela pela região certa</h3><p>Se o comprovante é de outra cidade e a parcela muda, a IA avisa o cliente antes do link de vistoria.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap dois">
+      <div>
+        <span class="kicker">Você no controle</span>
+        <h2>A IA trabalha. A decisão é sua.</h2>
+        <ul class="lista">
+          <li>Pause a IA num lead e assuma a conversa quando quiser.</li>
+          <li>Mude a etapa de um lead e mande a mensagem dela na hora.</li>
+          <li>Quando o cliente diz que já fechou em outro lugar ou vendeu o veículo, a IA para de insistir.</li>
+          <li>Você recebe aviso no seu WhatsApp quando algo pede a sua atenção.</li>
+        </ul>
+      </div>
+      <div class="caixa">
+        <h3>Sua conta protegida</h3>
+        <p>Entrada com código no seu WhatsApp quando o acesso é de um aparelho novo.</p>
+        <p>Cópia diária dos seus dados.</p>
+        <p>Seus leads são só seus: cada consultor vê apenas a própria carteira.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="preco" id="preco">
+    <div class="wrap preco-grid">
+      <div>
+        <span class="kicker">Preço</span>
+        <h2>Um valor fixo por mês.</h2>
+        <p class="lead">Você paga o mês para começar, sem fidelidade. Se não fizer sentido para você, cancele pela própria tela da assinatura.</p>
+      </div>
+      <div class="cartao">
+        <div class="valor">R$ 1.000 <small>por mês</small></div>
+        <ul>
+          <li>IA atendendo no seu WhatsApp, em seu nome</li>
+          <li>Cotação, acompanhamento, documentos e vistoria</li>
+          <li>CRM, fila do dia e captação de rua</li>
+          <li>Seus áudios e vídeo nas etapas certas</li>
+        </ul>
+        <a class="btn btn-cobre" style="width:100%" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
+        <p class="aparte">À parte: o uso da IA é cobrado direto pela Anthropic, na sua conta. O valor depende de quantas conversas você tem, e você acompanha o gasto no painel deles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <div class="wrap">
+      <span class="kicker">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>É só para consultores da APVS?</summary>
+          <p>Sim. Os roteiros, a cotação e a vistoria seguem os produtos e o processo da APVS.</p>
+        </details>
+        <details>
+          <summary>A IA fala em meu nome?</summary>
+          <p>Sim. Ela se apresenta com o seu primeiro nome e manda os áudios e o vídeo que você gravou. Quem conversa com o cliente é "você".</p>
+        </details>
+        <details>
+          <summary>Que número de WhatsApp a IA usa?</summary>
+          <p>Você conecta o número que vai atender os clientes depois de criar a conta. O WhatsApp que você informa no cadastro serve só para o código de segurança e os avisos da conta.</p>
+        </details>
+        <details>
+          <summary>Quanto custa o uso da IA?</summary>
+          <p>É cobrado pela Anthropic, direto na sua conta, e varia com o volume de conversas. Você acompanha o gasto no painel deles.</p>
+        </details>
+        <details>
+          <summary>Posso assumir uma conversa?</summary>
+          <p>Pode. Pause a IA no lead e responda você. Depois é só retomar.</p>
+        </details>
+        <details>
+          <summary>Tem fidelidade? Como cancelo?</summary>
+          <p>Não tem fidelidade. Você cancela pela tela Minha assinatura e continua com acesso até o fim do período já pago.</p>
+        </details>
+        <details>
+          <summary>Como pago?</summary>
+          <p>Pix, cartão ou boleto, com pagamento pelo Asaas. A conta é liberada assim que o pagamento é confirmado.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="claro final">
+    <div class="wrap">
+      <h2>Comece hoje.</h2>
+      <p class="lead">Crie a conta em 2 minutos, conecte seu WhatsApp e grave seus áudios. A IA começa a atender por você.</p>
+      <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Criar minha conta</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Holanda IA</span>
+    <span>
+      <a href="https://app.holandaia.com.br/termos">Termos de uso</a> ·
+      <a href="https://app.holandaia.com.br/privacidade">Privacidade</a> ·
+      <a href="https://app.holandaia.com.br/admin/painel/crm/login">Entrar</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
