@@ -156,6 +156,8 @@
   footer p{margin:2px 0}
   .wa-flutuante{position:fixed;right:16px;bottom:16px;z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:999px;background:#1F7A4D;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(30,27,46,.25)}
   .wa-flutuante:hover{background:#17623D}
+.voz{padding:56px 0}.voz-itens{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.voz-itens li{background:var(--creme);border:1px solid var(--linha);border-radius:14px;padding:18px 20px;color:var(--suave);font-size:15px}.voz-itens b{display:block;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:19px;color:var(--anil);margin-bottom:2px}
+@media (max-width:700px){.voz-itens{grid-template-columns:1fr}.wa-flutuante{padding:12px}.wa-flutuante span{display:none}footer{padding-bottom:84px}}
   /* faq */
   .faq{max-width:780px}
   details{border-bottom:1px solid var(--linha);padding:18px 0}
@@ -248,7 +250,7 @@
             <div class="msg ia">Pronto! Segue a cotação do seu carro, com a adesão e a parcela mensal.<span class="h">22:49</span></div>
             <div class="msg ia audio"><i></i><span class="onda"></span><span class="h">1:12</span></div>
           </div>
-          <p class="exemplo">Exemplo ilustrativo. A IA usa o seu nome e os seus áudios.</p>
+          <p class="exemplo">Exemplo ilustrativo. O cliente vê a sua foto e o seu nome e ouve os áudios que você gravou.</p>
         </div>
       </div>
     </div>
@@ -265,7 +267,20 @@
     </div>
   </div>
 
-  <section id="como-funciona">
+  <section class="claro voz" id="sua-voz">
+<div class="wrap">
+<span class="kicker">Seu nome, sua voz</span>
+<h2>O cliente fala com você.</h2>
+<p class="lead">A IA atende pelo seu próprio WhatsApp: o cliente vê a sua foto e o seu nome, e ela se apresenta com o seu primeiro nome. Você grava os áudios e o vídeo uma vez só, e a IA usa sempre, na etapa certa.</p>
+<ul class="voz-itens">
+<li><b>Seu WhatsApp</b>sua foto e seu nome de perfil</li>
+<li><b>Seu nome</b>“Aqui é o Marcos da APVS”</li>
+<li><b>Sua voz</b>gravada uma vez, usada em toda conversa, sem voz de robô</li>
+</ul>
+</div>
+</section>
+
+<section id="como-funciona">
     <div class="wrap">
       <span class="kicker">Como funciona</span>
       <h2>A IA faz o caminho que você já faz, sem esquecer ninguém.</h2>
@@ -388,7 +403,7 @@
         </details>
         <details>
           <summary>A IA fala em meu nome?</summary>
-          <p>Sim. Ela se apresenta com o seu primeiro nome e manda os áudios e o vídeo que você gravou. Quem conversa com o cliente é "você".</p>
+          <p>Sim. Ela atende pelo seu WhatsApp, com a sua foto e o seu nome, e se apresenta com o seu primeiro nome. Os áudios e o vídeo são gravados por você uma vez só, e a IA usa sempre. Quem conversa com o cliente é você.</p>
         </details>
         <details>
           <summary>Que número de WhatsApp a IA usa?</summary>
