@@ -214,25 +214,6 @@
 .prova-num + .nota{margin-top:12px}
 @media (max-width:600px){.prova-num{gap:12px}.prova-num li{padding:16px;font-size:14px}.prova-num b{font-size:26px;white-space:nowrap}}
 
-  /* painel do consultor (12/12/2026) */
-  .painel{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 40px}
-  .tela{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:18px;box-shadow:0 10px 28px rgba(42,36,82,.07)}
-  .tela-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
-  .tela-top b{font-size:15px;color:var(--anil)}
-  .tela-top span{font-size:12px;color:var(--suave)}
-  .tela ul{list-style:none;margin:0;padding:0}
-  .tela li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #EEE8DC;font-size:14px;color:var(--tinta)}
-  .tela li:first-child{border-top:0}
-  .tela li small{display:block;font-size:12px;color:var(--suave)}
-  .barra{flex:1;height:8px;border-radius:99px;background:var(--creme-2);overflow:hidden;max-width:110px}
-  .barra i{display:block;height:100%;background:var(--cobre);border-radius:99px}
-  .num{min-width:22px;text-align:right;font-weight:600;color:var(--anil)}
-  .tag{position:static;font-size:11px;font-weight:600;padding:3px 8px;border-radius:99px;white-space:nowrap}
-  .tag.esp{background:#FDECEC;color:#8A1F1F}.tag.zero{background:#FFF4E0;color:#8A5A12}.tag.link{background:#E9E6F5;color:var(--anil)}
-  .tela .funil li{display:grid;grid-template-columns:1fr 96px 26px;gap:12px}
-  .tela .funil .barra{max-width:none}
-  .exemplo{font-size:12px;color:var(--suave);margin-top:-26px;margin-bottom:30px;text-align:left}
-  @media(max-width:860px){.painel{grid-template-columns:1fr}.tela{padding:16px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Holanda IA","legalName":"G de Holanda Melo Apoio Adm Ltda","taxID":"17.219.993/0001-90","url":"https://holandaia.com.br/","logo":"https://holandaia.com.br/icon-512.png","email":"gustavo.holanda@outlook.com","address":{"@type":"PostalAddress","addressLocality":"Recife","addressRegion":"PE","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","telephone":"+55-81-98505-1354","contactType":"customer support","availableLanguage":"Portuguese"}}
@@ -346,37 +327,7 @@
   <section class="claro">
     <div class="wrap">
       <span class="kicker">O que vem junto</span>
-      <h2>A IA atende. Você acompanha e entra quando precisa.</h2>
-      <p class="lead">No seu painel, o que a IA já resolveu e o que está esperando por você.</p>
-      <div class="painel" aria-label="Exemplo do painel do consultor">
-        <div class="tela">
-          <div class="tela-top"><b>Funil</b><span>este mês</span></div>
-          <ul class="funil">
-            <li>Novos contatos<span class="barra"><i style="width:100%"></i></span><span class="num">18</span></li>
-            <li>Cotação enviada<span class="barra"><i style="width:78%"></i></span><span class="num">14</span></li>
-            <li>Documentos<span class="barra"><i style="width:33%"></i></span><span class="num">6</span></li>
-            <li>Vistoria<span class="barra"><i style="width:17%"></i></span><span class="num">3</span></li>
-          </ul>
-        </div>
-        <div class="tela">
-          <div class="tela-top"><b>Fila do dia</b><span>3 precisam de você</span></div>
-          <ul>
-            <li><span>Carlos<small>escreveu com a IA pausada</small></span><span class="tag esp">esperando 12 min</span></li>
-            <li><span>Ana<small>carro zero, cotação na mão</small></span><span class="tag zero">carro zero</span></li>
-            <li><span>João<small>link de vistoria não gerou</small></span><span class="tag link">link travado</span></li>
-          </ul>
-        </div>
-        <div class="tela">
-          <div class="tela-top"><b>Links de captação</b><span>contatos no mês</span></div>
-          <ul>
-            <li>Internet<span class="num">8</span></li>
-            <li>Indicação<span class="num">5</span></li>
-            <li>Parceria<span class="num">3</span></li>
-            <li>Rua<span class="num">2</span></li>
-          </ul>
-        </div>
-      </div>
-      <p class="exemplo">Dados de exemplo.</p>
+      <h2>Tudo num lugar só.</h2>
       <div class="grade">
         <div class="item"><h3>CRM com funil</h3><p>Cada lead na etapa em que está, com a conversa inteira, notas e histórico.</p></div>
         <div class="item"><h3>Fila do dia</h3><p>Mostra só o que precisa de você: cliente esperando com a IA pausada, carro zero, link travado. O resto a IA conduz.</p></div>
