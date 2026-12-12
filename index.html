@@ -207,6 +207,12 @@
 .conta-exemplo p{color:#E9E6F5;font-size:16px;margin:0 0 16px}
 .conta-exemplo b{color:#fff}
 @media (max-width:600px){.atalhos-cel{display:flex;justify-content:center;gap:22px;border-top:1px solid var(--linha);font-size:14px}.atalhos-cel a{display:inline-flex;align-items:center;min-height:40px;color:var(--suave);text-decoration:none}.conta-exemplo .btn{width:100%}}
+.prova-num{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0;padding:0}
+.prova-num li{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:20px;color:var(--suave);font-size:15px}
+.prova-num b{display:block;font-family:Fraunces,Georgia,serif;font-size:34px;color:var(--anil);line-height:1.1;margin-bottom:6px}
+@media (max-width:900px){.prova-num{grid-template-columns:1fr 1fr}}
+.prova-num + .nota{margin-top:12px}
+@media (max-width:600px){.prova-num{gap:12px}.prova-num li{padding:16px;font-size:14px}.prova-num b{font-size:26px;white-space:nowrap}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Holanda IA","legalName":"G de Holanda Melo Apoio Adm Ltda","taxID":"17.219.993/0001-90","url":"https://holandaia.com.br/","logo":"https://holandaia.com.br/icon-512.png","email":"gustavo.holanda@outlook.com","address":{"@type":"PostalAddress","addressLocality":"Recife","addressRegion":"PE","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","telephone":"+55-81-98505-1354","contactType":"customer support","availableLanguage":"Portuguese"}}
@@ -273,7 +279,22 @@
     </div>
   </div>
 
-  <section class="claro voz" id="sua-voz">
+  <section id="na-pratica">
+<div class="wrap">
+<span class="kicker">Na prática</span>
+<h2>Uma semana real, na conta do Gustavo</h2>
+<p class="lead">Números da conta de consultor de Gustavo Holanda, gerente master da APVS, de 5 a 12 de dezembro de 2026, neste mesmo sistema.</p>
+<ul class="prova-num">
+<li><b>14</b>contatos atendidos pela IA</li>
+<li><b>13</b>cotações enviadas na conversa</li>
+<li><b>10 de 14</b>chegaram à noite ou no fim de semana</li>
+<li><b>Segundos</b>até a primeira resposta</li>
+</ul>
+<p class="nota">Contagem direta do sistema, sem arredondar. Os números são atualizados conforme a conta cresce.</p>
+</div>
+</section>
+
+<section class="claro voz" id="sua-voz">
 <div class="wrap">
 <span class="kicker">Seu nome, sua voz</span>
 <h2>O cliente fala com você.</h2>
