@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holanda IA · Atendimento com IA no WhatsApp para consultores independentes APVS</title>
-<meta name="description" content="IA que atende seus contatos no WhatsApp, em seu nome, 24h: cotação, acompanhamento, documentos e vistoria. Sem mensalidade: R$ 5,00 por conversa, pré-pago, recarga a partir de R$ 50,00.">
+<meta name="description" content="IA que atende seus contatos no WhatsApp, em seu nome, 24h: cotação, acompanhamento, documentos e vistoria. Sem mensalidade: R$ 5,00 por conversa, pré-pago, recarga a partir de R$ 50.">
 <link rel="canonical" href="https://holandaia.com.br/">
 <meta property="og:title" content="Holanda IA · Do primeiro oi à vistoria">
 <meta property="og:description" content="IA que atende seus contatos no WhatsApp em seu nome, 24 horas. Feita para consultores independentes APVS.">
@@ -238,7 +238,7 @@ summary:hover{color:#9E5F31}
 @media (min-width:901px){
   .passos{grid-template-columns:repeat(2,1fr);gap:20px}
   #duvidas .wrap{display:grid;grid-template-columns:300px minmax(0,680px);column-gap:72px;align-items:start}
-  #duvidas .kicker,#duvidas h2{grid-column:1}
+  #duvidas .duv-tit{grid-column:1;position:sticky;top:104px}
   #duvidas .faq{grid-column:2;grid-row:1 / span 3;max-width:680px}
 }
 #preco .wrap>.kicker,#preco .wrap>h2,#preco .wrap>.lead{display:block;text-align:center;margin-left:auto;margin-right:auto}
@@ -266,6 +266,23 @@ footer a{display:inline;min-height:0}
   footer{padding:28px 0 calc(20px + env(safe-area-inset-bottom))}
   .rod-final{padding-right:84px}
 }
+/* auditoria premium, rodada 2 */
+.atalhos-cel{background:var(--creme);border-top:0;border-bottom:1px solid var(--linha)}
+@media (max-width:600px){html{scroll-padding-top:80px}}
+.marca{min-height:44px}
+@media (max-width:420px){.marca-h{height:20px;width:17.4px}}
+summary{text-wrap:balance}
+.planos.dois .plano{border-width:2px}
+.msg .h{font-size:12px}
+.exemplo,.fone-topo small,.selo{font-size:13px}
+b,strong{font-weight:600}
+.avatar{font-weight:600}
+.regra{max-width:760px;margin:20px auto 0;border-top:1px solid rgba(255,255,255,.12);border-bottom:0;padding:4px 0 0}
+.regra summary{color:#F4F1EA;font-size:15px;font-weight:600}
+.regra summary::after{color:#C98A5A}
+.regra summary:hover{color:#C98A5A}
+.regra .aparte{border-top:0;padding-top:0;margin-top:4px}
+@media (max-width:700px){.rod-contato a,.rod-links a{display:inline-block;padding:14px 0;margin:-14px 0;min-height:0}}
 
 </style>
 <script type="application/ld+json">
@@ -276,7 +293,7 @@ footer a{display:inline;min-height:0}
 
 <header>
   <div class="wrap topo">
-    <a class="marca" href="#" aria-label="Holanda IA, início"><b><svg class="marca-h" viewBox="-3 -3 34 40" aria-hidden="true"><rect x="0.7" y="0" width="4.6" height="34" rx="1.3" fill="currentColor"/><rect x="22.7" y="0" width="4.6" height="34" rx="1.3" fill="currentColor"/><path d="M3 25L25 11" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><circle cx="3" cy="25" r="6" fill="#B9733F"/></svg>olanda <span>IA</span></b></a>
+    <a class="marca" href="#" aria-label="Holanda IA, início"><b><svg class="marca-h" viewBox="-3 -3 34 40" aria-hidden="true"><rect x="0.2" y="0" width="5.6" height="34" rx="1.5" fill="currentColor"/><rect x="22.2" y="0" width="5.6" height="34" rx="1.5" fill="currentColor"/><path d="M3 25L25 11" stroke="currentColor" stroke-width="5.6" stroke-linecap="round"/><circle cx="3" cy="25" r="6" fill="#B9733F"/></svg>olanda <span>IA</span></b></a>
     <nav>
       <a class="l" href="#como-funciona">Como funciona</a>
       <a class="l" href="#preco">Preço</a>
@@ -285,8 +302,8 @@ footer a{display:inline;min-height:0}
       <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a>
     </nav>
   </div>
-  <nav class="atalhos-cel" aria-label="Atalhos"><a href="#como-funciona">Como funciona</a><a href="#preco">Preço</a><a href="#duvidas">Dúvidas</a></nav>
 </header>
+<nav class="atalhos-cel" aria-label="Atalhos"><a href="#como-funciona">Como funciona</a><a href="#preco">Preço</a><a href="#duvidas">Dúvidas</a></nav>
 
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <main id="conteudo">
@@ -446,7 +463,7 @@ footer a{display:inline;min-height:0}
         <li>Seus áudios nas etapas certas</li>
       </ul>
       <p class="nota" style="margin-top:16px;color:#F3EEE6;opacity:1"><b style="color:#C98A5A">Amplie seu atendimento:</b> WhatsApps adicionais sem mensalidade, usando o mesmo saldo de conversas da conta.</p>
-      <p class="aparte">Cada conversa é cobrada quando a IA manda a primeira mensagem ao contato, pelo seu WhatsApp ou pela captação, mesmo que ele não responda, e vale 30 dias: dentro desse prazo, acompanhamento e retorno não contam de novo. Depois dos 30 dias, só conta nova conversa se o contato voltar a falar e a IA voltar a atender. O saldo não vence. O Holanda IA não vende nem gera contatos.</p>
+      <details class="regra"><summary>Como a conversa é contada</summary><p class="aparte">Cada conversa é cobrada quando a IA manda a primeira mensagem ao contato, pelo seu WhatsApp ou pela captação, mesmo que ele não responda, e vale 30 dias: dentro desse prazo, acompanhamento e retorno não contam de novo. Depois dos 30 dias, só conta nova conversa se o contato voltar a falar e a IA voltar a atender. O saldo não vence. O Holanda IA não vende nem gera contatos.</p></details>
     </div>
   </section>
 
@@ -463,8 +480,8 @@ footer a{display:inline;min-height:0}
 
   <section id="duvidas">
     <div class="wrap">
-      <span class="kicker">Dúvidas</span>
-      <h2>Perguntas frequentes</h2>
+      <div class="duv-tit"><span class="kicker">Dúvidas</span>
+      <h2>Perguntas frequentes</h2></div>
       <div class="faq">
         <details>
           <summary>Posso usar o meu WhatsApp pessoal?</summary>
