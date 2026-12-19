@@ -246,6 +246,11 @@ summary:hover{color:#9E5F31}
 .inclui li{display:grid;grid-template-columns:20px 1fr;gap:8px}
 .inclui li::before{content:"✓"}
 #preco .nota,#preco .aparte{max-width:760px;margin-left:auto;margin-right:auto}
+.topo .btn{white-space:nowrap}
+.kicker{text-wrap:balance}
+@media (max-width:600px){.kicker{display:block;letter-spacing:.08em}}
+@media (max-width:420px){.topo{gap:10px}.topo nav{gap:10px}.topo .btn{padding:8px 12px;font-size:14px}.marca{font-size:19px}}
+@media (max-width:360px){.topo .btn{padding:8px 10px;font-size:13px}.marca{font-size:18px}}
 /* rodapé em 3 grupos */
 footer{padding:32px 0 32px}
 footer .wrap.rodape{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px 40px;align-items:start}
