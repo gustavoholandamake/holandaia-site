@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holanda IA · Atendimento com IA no WhatsApp para consultores independentes APVS</title>
-<meta name="description" content="IA que atende seus contatos no WhatsApp, em seu nome, 24h: cotação, acompanhamento, documentos e vistoria. Sem mensalidade: R$ 5 por conversa, pré-pago, recarga a partir de R$ 50.">
+<meta name="description" content="IA que atende seus contatos no WhatsApp, em seu nome, 24h: cotação, acompanhamento, documentos e vistoria. Sem mensalidade: R$ 5,00 por conversa, pré-pago, recarga a partir de R$ 50,00.">
 <link rel="canonical" href="https://holandaia.com.br/">
-<meta property="og:title" content="Holanda IA — Do primeiro oi à vistoria">
+<meta property="og:title" content="Holanda IA · Do primeiro oi à vistoria">
 <meta property="og:description" content="IA que atende seus contatos no WhatsApp em seu nome, 24 horas. Feita para consultores independentes APVS.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://holandaia.com.br/">
@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232A2452'/%3E%3Crect x='16.25' y='13' width='9.5' height='38' rx='2.66' fill='%23F4F1EA'/%3E%3Crect x='38.25' y='13' width='9.5' height='38' rx='2.66' fill='%23F4F1EA'/%3E%3Cpath d='M21 40L43 26' stroke='%23F4F1EA' stroke-width='9.5' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='40' r='6.2' fill='%23B9733F'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -32,7 +32,7 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{background:var(--creme);color:var(--tinta);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  body{background:var(--creme);color:var(--tinta);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
   h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.15;color:var(--anil)}
@@ -216,9 +216,51 @@
 .prova-num + .nota{margin-top:12px}
 @media (max-width:600px){.prova-num{gap:12px}.prova-num li{padding:16px;font-size:14px}.prova-num b{font-size:26px;white-space:nowrap}}
 
-/* rodapé: linhas com o mesmo espaço, sem links esticados (19/12/2026) */
-footer p{margin:0;padding:6px 0}
-footer a{min-height:0}
+
+/* auditoria premium (19/12/2026) */
+html{scroll-padding-top:84px}
+@media (max-width:600px){html{scroll-padding-top:124px}.atalhos-cel a{min-height:44px}}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+.nowrap{white-space:nowrap}
+.marca-h{height:.92em;width:.8em;margin-right:.03em}
+h3,.voz-itens b,.faixa b{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:600;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.3}
+.voz-itens b{font-size:17px}
+.faixa b{font-size:17px;margin-bottom:2px}
+.faixa ul{align-items:start}
+@media (max-width:900px){.faixa ul{gap:24px 20px}}
+.msg .h{color:#4E5E4E}
+.wa-flutuante{background:#2F7A55;transition:background .15s ease,transform .15s ease}
+.wa-flutuante:hover{background:#256446;transform:translateY(-1px)}
+summary{transition:color .15s ease}
+summary:hover{color:#9E5F31}
+@media (min-width:901px){
+  .passos{grid-template-columns:repeat(2,1fr);gap:20px}
+  #duvidas .wrap{display:grid;grid-template-columns:300px minmax(0,680px);column-gap:72px;align-items:start}
+  #duvidas .kicker,#duvidas h2{grid-column:1}
+  #duvidas .faq{grid-column:2;grid-row:1 / span 3;max-width:680px}
+}
+#preco .wrap>.kicker,#preco .wrap>h2,#preco .wrap>.lead{display:block;text-align:center;margin-left:auto;margin-right:auto}
+.inclui{max-width:760px;margin-left:auto;margin-right:auto}
+.inclui li{display:grid;grid-template-columns:20px 1fr;gap:8px}
+.inclui li::before{content:"✓"}
+#preco .nota,#preco .aparte{max-width:760px;margin-left:auto;margin-right:auto}
+/* rodapé em 3 grupos */
+footer{padding:32px 0 32px}
+footer .wrap.rodape{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px 40px;align-items:start}
+footer p{margin:0;padding:2px 0;line-height:1.55}
+footer a{display:inline;min-height:0}
+.rod-nome{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--anil);margin-bottom:6px}
+.rod-nome svg{flex:none}
+.rod-marca p:not(.rod-nome),.rod-final p{font-size:13px}
+.rod-links a{display:inline-flex;align-items:center;min-height:44px}
+.rod-final p:last-child{padding-top:0}
+@media (max-width:700px){
+  footer .wrap.rodape{grid-template-columns:1fr;gap:16px}
+  footer{padding:28px 0 calc(20px + env(safe-area-inset-bottom))}
+  .rod-final{padding-right:84px}
+}
 
 </style>
 <script type="application/ld+json">
@@ -253,7 +295,7 @@ footer a{min-height:0}
           <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a>
           <a class="btn btn-linha" href="#como-funciona">Ver como funciona</a>
         </div>
-        <p class="nota"><b>Você traz os contatos. A IA atende.</b><br>Sem mensalidade · R$ 5,00 por conversa · recarga a partir de R$ 50 · sem fidelidade · Pix, cartão ou boleto</p>
+        <p class="nota"><b>Você traz os contatos. A IA atende.</b><br>Sem mensalidade e sem fidelidade. R$ 5,00 por conversa, com recarga a partir de R$ 50 por Pix, cartão ou boleto.</p>
       </div>
 
       <div>
@@ -264,7 +306,7 @@ footer a{min-height:0}
           </div>
           <div class="chat">
             <div class="msg lead">Boa noite, quero uma cotação<span class="h">22:47</span></div>
-            <div class="msg ia">Boa noite! Aqui é o Marcos da APVS 😃 Me passa a placa do seu veículo que eu já te mando os valores.<span class="h">22:47</span></div>
+            <div class="msg ia">Boa noite! Aqui é o Marcos, consultor APVS 😃 Me passa a placa do seu veículo que eu já te mando os valores.<span class="h">22:47</span></div>
             <div class="msg lead">ABC1D23<span class="h">22:48</span></div>
             <div class="msg ia">Pronto! Segue a cotação do seu carro, com a adesão e a parcela mensal.<span class="h">22:49</span></div>
             <div class="msg ia audio"><i></i><span class="onda"></span><span class="h">1:12</span></div>
@@ -294,11 +336,11 @@ footer a{min-height:0}
 <p class="lead">A IA atende pelo seu próprio WhatsApp: o lead vê a sua foto e o seu nome, e ela se apresenta com o seu primeiro nome. Você grava os áudios uma vez só, e a IA usa sempre, na etapa certa.</p>
 <ul class="voz-itens">
 <li><b>Seu WhatsApp</b>Sua foto e seu nome de perfil</li>
-<li><b>Seu nome</b>“Aqui é o Marcos da APVS”</li>
+<li><b>Seu nome</b>“Aqui é o Marcos, consultor APVS”</li>
 <li><b>Sua voz</b>Gravada uma vez, usada em toda conversa, sem voz de robô</li>
 </ul>
 <div class="aviso-wa" role="note" style="margin-top:24px;padding:16px 18px;border-radius:14px;background:#FBEFE6;border:1px solid #E7C9AE;color:#2A2452;font-size:15px;line-height:1.55;max-width:780px">
-  <b>⚠ Não use o seu WhatsApp pessoal.</b> A IA responde todo mundo que mandar mensagem para esse número como se fosse um lead pedindo cotação de proteção patrimonial: família, amigos, associados e grupos. Cada nova conversa gasta R$ 5,00 dos seus créditos. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.
+  <b>⚠ Não use o seu WhatsApp pessoal.</b> A IA responde todo mundo que mandar mensagem para esse número como se fosse um lead pedindo cotação de proteção patrimonial: família, amigos, associados e grupos. Cada nova conversa gasta R$ 5,00 do seu saldo. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.
 </div>
 </div>
 </section>
@@ -329,7 +371,7 @@ footer a{min-height:0}
       <p class="nota" style="margin-top:20px;">Você grava 6 áudios curtos uma única vez, na configuração. Depois, a IA envia sozinha.</p>
       <div class="ctas ctas-meio">
         <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a>
-        <p class="nota">Sem mensalidade · R$ 5,00 por conversa · recarga a partir de R$ 50 · sem fidelidade</p>
+        <p class="nota">Sem mensalidade e sem fidelidade. R$ 5,00 por conversa, com recarga a partir de R$ 50.</p>
       </div>
     </div>
   </section>
@@ -374,24 +416,24 @@ footer a{min-height:0}
     <div class="wrap">
       <span class="kicker">Preço</span>
 <h2>Você traz os contatos. A IA atende.</h2>
-<p class="lead">Sem mensalidade. Você paga só as conversas que a IA atender, com crédito pré-pago. Sem fidelidade.</p>
+<p class="lead">Sem mensalidade. Você paga só as conversas que a IA atender, com saldo pré-pago. Sem fidelidade.</p>
 <div class="planos dois">
 <div class="plano">
 <h3>Cadastro</h3>
 <p class="qtd">WhatsApp conectado + sistema completo</p>
-<div class="valor">R$ 0</div>
-<p class="pl">Sem mensalidade · sem taxa de adesão · sem fidelidade</p>
+<div class="valor">R$ 0,00</div>
+<p class="pl">Sem mensalidade, sem taxa de adesão e sem fidelidade.</p>
 </div>
 <div class="mais" aria-hidden="true">+</div>
 <div class="plano destaque">
 <span class="selo">Pré-pago</span>
 <h3>Conversas</h3>
 <p class="qtd">Cada contato que a IA atende</p>
-<div class="valor">R$ 5,00</div>
-<p class="pl">Por conversa · recarga a partir de R$ 50 por Pix, cartão ou boleto, ou automática no cartão</p>
+<div class="valor">R$ 5,00</div>
+<p class="pl">Por conversa. Recarga a partir de R$ 50 por Pix, cartão ou boleto, ou automática no cartão.</p>
 </div>
 </div>
-<div class="conta-exemplo"><p><b>Exemplo:</b> 20 conversas × R$ 5,00 = <b>R$ 100,00</b> (conversa válida por 30 dias)</p><a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a></div>
+<div class="conta-exemplo"><p><b>Exemplo:</b> 20 conversas × R$ 5,00 = <b>R$ 100,00</b> (conversa válida por 30 dias)</p><a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a></div>
 <ul class="inclui">
         <li>IA atendendo no seu WhatsApp, em seu nome</li>
         <li>Cotação, acompanhamento, documentos e vistoria</li>
@@ -399,7 +441,7 @@ footer a{min-height:0}
         <li>Seus áudios nas etapas certas</li>
       </ul>
       <p class="nota" style="margin-top:16px;color:#F3EEE6;opacity:1"><b style="color:#C98A5A">Amplie seu atendimento:</b> WhatsApps adicionais sem mensalidade, usando o mesmo saldo de conversas da conta.</p>
-      <p class="aparte">Cada conversa é cobrada quando a IA manda a primeira mensagem ao contato, pelo seu WhatsApp ou pela captação, mesmo que ele não responda, e vale 30 dias: dentro desse prazo, acompanhamento e retorno não contam de novo. Depois dos 30 dias, só conta nova conversa se o contato voltar a falar e a IA voltar a atender. Os créditos não vencem. O Holanda IA não vende nem gera contatos.</p>
+      <p class="aparte">Cada conversa é cobrada quando a IA manda a primeira mensagem ao contato, pelo seu WhatsApp ou pela captação, mesmo que ele não responda, e vale 30 dias: dentro desse prazo, acompanhamento e retorno não contam de novo. Depois dos 30 dias, só conta nova conversa se o contato voltar a falar e a IA voltar a atender. O saldo não vence. O Holanda IA não vende nem gera contatos.</p>
     </div>
   </section>
 
@@ -421,7 +463,7 @@ footer a{min-height:0}
       <div class="faq">
         <details>
           <summary>Posso usar o meu WhatsApp pessoal?</summary>
-          <p>Não. A IA responde todo mundo que mandar mensagem para esse número como se fosse um cliente: família, amigos, associados e grupos, e cada nova conversa gasta R$ 5,00 dos seus créditos. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.</p>
+          <p>Não. A IA responde todo mundo que mandar mensagem para esse número como se fosse um lead: família, amigos, associados e grupos, e cada nova conversa gasta R$ 5,00 do seu saldo. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.</p>
         </details>
         <details>
           <summary>É só para consultores independentes APVS?</summary>
@@ -437,7 +479,7 @@ footer a{min-height:0}
         </details>
         <details>
           <summary>Posso usar mais de um WhatsApp?</summary>
-          <p>Pode. Cada número adicional não tem mensalidade: ele usa o mesmo saldo de conversas da conta, a R$ 5,00 por conversa. Você solicita pelo sistema e pode cancelar apenas esse número, mantendo os demais.</p>
+          <p>Pode. Cada número adicional não tem mensalidade: ele usa o mesmo saldo de conversas da conta, a R$ 5,00 por conversa. Você solicita pelo sistema e pode cancelar apenas esse número, mantendo os demais.</p>
         </details>
         <details>
           <summary>Preciso de um número de WhatsApp só para isso?</summary>
@@ -445,7 +487,7 @@ footer a{min-height:0}
         </details>
         <details>
           <summary>Em quanto tempo começo?</summary>
-          <p>O cadastro leva 2 minutos e é grátis. Depois, preparamos o seu WhatsApp e avisamos você. Aí é só conectar o número, que leva 1 minuto, gravar os seus áudios e fazer a primeira recarga, a partir de R$ 50: a IA começa a atender.</p>
+          <p>O cadastro leva 2 minutos e é grátis. Depois, preparamos o seu WhatsApp e avisamos você. Aí é só conectar o número, que leva 1 minuto, gravar os seus áudios e fazer a primeira recarga, a partir de R$ 50: a IA começa a atender.</p>
         </details>
         <details>
           <summary>E se a IA errar com um lead?</summary>
@@ -460,12 +502,12 @@ footer a{min-height:0}
           <p>Cada contato que a IA atende, seja quem chamou no seu WhatsApp ou quem você cadastrou na captação. É cobrada uma vez, quando a IA manda a primeira mensagem, mesmo que o contato não responda, e vale 30 dias, não importa quantas mensagens troquem. Depois dos 30 dias, só conta de novo se o contato voltar a falar e a IA voltar a atender (num remarketing, por exemplo). Mensagem automática sem resposta não gera nova cobrança.</p>
         </details>
         <details>
-          <summary>E se meus créditos acabarem?</summary>
-          <p>Você recebe um aviso no WhatsApp quando o saldo estiver acabando e quando acabar. Sem crédito, leads novos entram sem a IA até você recarregar; quem já está em conversa continua sendo atendido. Para nunca parar, ligue a recarga automática no cartão: você escolhe o saldo mínimo e o valor da recarga.</p>
+          <summary>E se o meu saldo acabar?</summary>
+          <p>Você recebe um aviso no WhatsApp quando o saldo estiver acabando e quando acabar. Sem saldo, leads novos entram sem a IA até você recarregar; quem já está em conversa continua sendo atendido. Para nunca parar, ligue a recarga automática no cartão: você escolhe o saldo mínimo e o valor da recarga.</p>
         </details>
 <details>
 <summary>E os disparos pela API oficial do WhatsApp?</summary>
-<p>São opcionais. Se você usar, cada mensagem de disparo entregue é cobrada pela Meta, cerca de R$ 0,35, direto no cartão da sua conta da Meta (Business Manager). O Holanda IA não cobra, não repassa e não vende pacotes dessas mensagens, e elas não usam os seus créditos. Quando o lead responde, a IA continua a conversa normalmente.</p>
+<p>São opcionais. Se você usar, cada mensagem de disparo entregue é cobrada pela Meta, cerca de R$ 0,35, direto no cartão da sua conta da Meta (Business Manager). O Holanda IA não cobra, não repassa e não vende pacotes dessas mensagens, e elas não usam o seu saldo. Quando o lead responde, a IA continua a conversa normalmente.</p>
 </details>
         <details>
           <summary>Número repetido ou errado conta?</summary>
@@ -494,25 +536,27 @@ footer a{min-height:0}
   <section class="claro final">
     <div class="wrap">
       <h2>Comece hoje.</h2>
-      <p class="lead">Crie a conta em 2 minutos, conecte seu WhatsApp, faça seu login na APVS Brasil e na APVS Truck, grave seus áudios e faça a primeira recarga: a IA começa a atender por você. O cadastro é grátis e não tem mensalidade: você paga só as conversas.</p>
+      <p class="lead">Crie a conta em 2 minutos, conecte seu WhatsApp, informe seu acesso APVS Brasil e APVS Truck, grave seus áudios e faça a primeira recarga: a IA começa a atender por você. O cadastro é grátis e não tem mensalidade: você paga só as conversas.</p>
       <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div>
-      <p><svg viewBox="0 0 64 64" width="20" height="20" aria-hidden="true" style="vertical-align:-4px;margin-right:6px"><rect width="64" height="64" rx="16" fill="#2A2452"/><rect x="16.25" y="13" width="9.5" height="38" rx="2.66" fill="#F4F1EA"/><rect x="38.25" y="13" width="9.5" height="38" rx="2.66" fill="#F4F1EA"/><path d="M21 40L43 26" stroke="#F4F1EA" stroke-width="9.5" stroke-linecap="round"/><circle cx="21" cy="40" r="6.2" fill="#B9733F"/></svg><b>Holanda IA</b> é um produto de G de Holanda Melo Apoio Adm Ltda · CNPJ 17.219.993/0001-90 · Recife - PE</p>
+  <div class="wrap rodape">
+    <div class="rod-marca">
+      <p class="rod-nome"><svg viewBox="0 0 64 64" width="20" height="20" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2A2452"/><rect x="16.25" y="13" width="9.5" height="38" rx="2.66" fill="#F4F1EA"/><rect x="38.25" y="13" width="9.5" height="38" rx="2.66" fill="#F4F1EA"/><path d="M21 40L43 26" stroke="#F4F1EA" stroke-width="9.5" stroke-linecap="round"/><circle cx="21" cy="40" r="6.2" fill="#B9733F"/></svg><b>Holanda IA</b></p>
+      <p>Um produto de G de Holanda Melo Apoio Adm Ltda</p>
+      <p><span class="nowrap">CNPJ 17.219.993/0001-90</span> · <span class="nowrap">Recife–PE</span></p>
+    </div>
+    <div class="rod-contato">
       <p>WhatsApp: <a href="https://wa.me/5511932110375?text=Oi!%20Vim%20pelo%20site%20do%20Holanda%20IA%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">(11) 93211-0375</a></p>
       <p>E-mail: <a href="mailto:contato@holandaia.com.br">contato@holandaia.com.br</a></p>
+    </div>
+    <div class="rod-final">
+      <p class="rod-links"><a href="https://app.holandaia.com.br/termos">Termos de uso</a> · <a href="https://app.holandaia.com.br/privacidade">Privacidade</a> · <a href="https://app.holandaia.com.br/admin/painel/crm/login">Entrar</a></p>
       <p>© 2026 Holanda IA</p>
     </div>
-    <span>
-      <a href="https://app.holandaia.com.br/termos">Termos de uso</a> ·
-      <a href="https://app.holandaia.com.br/privacidade">Privacidade</a> ·
-      <a href="https://app.holandaia.com.br/admin/painel/crm/login">Entrar</a>
-    </span>
   </div>
 </footer>
 
