@@ -283,6 +283,32 @@ b,strong{font-weight:600}
 .regra summary:hover{color:#C98A5A}
 .regra .aparte{border-top:0;padding-top:0;margin-top:4px}
 @media (max-width:700px){.rod-contato a,.rod-links a{display:inline-block;padding:14px 0;margin:-14px 0;min-height:0}}
+/* 24/12/2026: demonstração, começo em 5 passos e rodapé */
+.chat .msg.lead{font-size:inherit;color:inherit;max-width:86%}
+.chat{font-size:15px;line-height:1.45}
+.comeco{list-style:none;counter-reset:c;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:0 0 32px;text-align:left}
+.comeco li{counter-increment:c;background:var(--creme);border:1px solid var(--linha);border-radius:14px;padding:18px}
+.comeco li::before{content:counter(c);display:block;font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1;color:#9E5F31;margin-bottom:10px}
+.comeco b{display:block;color:var(--anil);line-height:1.3}
+.comeco span{display:block;color:var(--suave);font-size:14px;margin-top:4px;line-height:1.45}
+@media (max-width:900px){
+  .comeco{grid-template-columns:1fr;gap:0;margin-bottom:28px}
+  .comeco li{display:grid;grid-template-columns:34px 1fr;column-gap:10px;background:none;border:0;border-top:1px solid var(--linha);border-radius:0;padding:14px 0}
+  .comeco li:last-child{border-bottom:1px solid var(--linha)}
+  .comeco li::before{grid-row:1 / span 2;margin:0;padding-top:2px}
+}
+@media (max-width:700px){.planos.dois .plano .pl{margin-bottom:0}}
+@media (max-width:600px){
+  .final .btn{width:100%}
+  .wa-flutuante{width:48px;height:48px;min-height:48px;padding:0;right:12px;bottom:12px}
+  .wa-flutuante{transition:opacity .2s ease}
+  .wa-flutuante.some{opacity:0;pointer-events:none}
+}
+@media (min-width:701px){.rod-contato a,.rod-links a{display:inline-flex;align-items:center;min-height:44px;padding:0;margin:0}.rod-contato p{padding:0}}
+
+.faq-fim{margin-top:24px;color:var(--suave)}.faq-fim a{display:inline-flex;align-items:center;min-height:44px}
+.faq p a{color:#9E5F31;font-weight:600}
+
 
 </style>
 <script type="application/ld+json">
@@ -333,7 +359,7 @@ b,strong{font-weight:600}
             <div class="msg ia">Pronto! Segue a cotação do seu carro, com a adesão e a parcela mensal.<span class="h">22:49</span></div>
             <div class="msg ia audio"><i></i><span class="onda"></span><span class="h">1:12</span></div>
           </div>
-          <p class="exemplo">Exemplo ilustrativo. O lead vê a sua foto e o seu nome e ouve os áudios que você gravou e a IA usou ou enviou.</p>
+          <p class="exemplo">Exemplo ilustrativo. O lead vê a sua foto e o seu nome e ouve os áudios que você gravou.</p>
         </div>
       </div>
     </div>
@@ -361,8 +387,8 @@ b,strong{font-weight:600}
 <li><b>Seu nome</b>“Aqui é o Marcos, consultor APVS”</li>
 <li><b>Sua voz</b>Gravada uma vez, usada em toda conversa, sem voz de robô</li>
 </ul>
-<div class="aviso-wa" role="note" style="margin-top:24px;padding:16px 18px;border-radius:14px;background:#FBEFE6;border:1px solid #E7C9AE;color:#2A2452;font-size:15px;line-height:1.55;max-width:780px">
-  <b>⚠ Não use o seu WhatsApp pessoal.</b> A IA responde todo mundo que mandar mensagem para esse número como se fosse um lead pedindo cotação de proteção patrimonial: família, amigos, associados e grupos. Cada nova conversa gasta R$ 5,00 do seu saldo. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.
+<div class="aviso-wa" role="note" style="margin-top:24px;padding:16px 18px;border-radius:14px;background:#FBEFE6;border:1px solid #E7C9AE;color:#2A2452;font-size:15px;line-height:1.55">
+  <b>⚠ Não use o seu WhatsApp pessoal.</b> A IA responde todo mundo que escrever para o número como se fosse um lead: família, amigos, associados e grupos. Cada nova conversa custa R$&nbsp;5,00. Use um WhatsApp só de vendas: o que você já usa ou um chip novo.
 </div>
 </div>
 </section>
@@ -455,7 +481,7 @@ b,strong{font-weight:600}
 <p class="pl">Por conversa. Recarga a partir de R$ 50 por Pix, cartão ou boleto, ou automática no cartão.</p>
 </div>
 </div>
-<div class="conta-exemplo"><p><b>Exemplo:</b> 20 conversas × R$ 5,00 = <b>R$ 100,00</b> (conversa válida por 30 dias)</p><a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a></div>
+<div class="conta-exemplo"><p><b>Exemplo:</b> 20 conversas × R$ 5,00 = <b>R$ 100,00</b> (o mesmo contato não é cobrado de novo por 30 dias)</p><a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a></div>
 <ul class="inclui">
         <li>IA atendendo no seu WhatsApp, em seu nome</li>
         <li>Cotação, acompanhamento, documentos e vistoria</li>
@@ -485,7 +511,7 @@ b,strong{font-weight:600}
       <div class="faq">
         <details>
           <summary>Posso usar o meu WhatsApp pessoal?</summary>
-          <p>Não. A IA responde todo mundo que mandar mensagem para esse número como se fosse um lead: família, amigos, associados e grupos, e cada nova conversa gasta R$ 5,00 do seu saldo. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.</p>
+          <p>Não. A IA responde todo mundo que mandar mensagem para esse número como se fosse um lead: família, amigos, associados e grupos, e cada nova conversa custa R$ 5,00. Use um WhatsApp só de vendas: o que você já usa ou um chip novo. Depois do cadastro, você conecta esse número no painel, lendo um QR Code com o celular.</p>
         </details>
         <details>
           <summary>É só para consultores independentes APVS?</summary>
@@ -496,23 +522,19 @@ b,strong{font-weight:600}
           <p>Sim. Ela atende pelo seu WhatsApp, com a sua foto e o seu nome, e se apresenta com o seu primeiro nome. Os áudios são gravados por você uma vez só, e a IA usa sempre. A IA conduz o atendimento em seu nome. Você acompanha pelo CRM e pode assumir a conversa quando quiser.</p>
         </details>
         <details>
-          <summary>Que número de WhatsApp a IA usa?</summary>
-          <p>A IA atende no seu WhatsApp só de vendas, nunca no pessoal: pode ser o de vendas que você já usa ou um chip novo. Depois do cadastro, você conecta esse número no painel lendo um QR Code.</p>
-        </details>
-        <details>
           <summary>Posso usar mais de um WhatsApp?</summary>
           <p>Pode. Cada número adicional não tem mensalidade: ele usa o mesmo saldo de conversas da conta, a R$ 5,00 por conversa. Você solicita pelo sistema e pode cancelar apenas esse número, mantendo os demais.</p>
         </details>
         <details>
-          <summary>Preciso de um número de WhatsApp só para isso?</summary>
-          <p>Sim. A IA responde todo contato novo que chega no número conectado. Use um WhatsApp só de vendas, nunca o pessoal. Pode ser o de vendas que você já usa ou um chip novo.</p>
-        </details>
-        <details>
           <summary>Em quanto tempo começo?</summary>
-          <p>O cadastro leva 2 minutos e é grátis. Depois, preparamos o seu WhatsApp e avisamos você. Aí é só conectar o número, que leva 1 minuto, gravar os seus áudios e fazer a primeira recarga, a partir de R$ 50: a IA começa a atender.</p>
+          <p>O cadastro leva 2 minutos e é grátis. Depois, no seu ritmo, você conecta o WhatsApp de vendas, informa o seu acesso APVS, grava os seus áudios e faz a primeira recarga, a partir de R$ 50. Com isso pronto, a IA começa a atender.</p>
         </details>
         <details>
-          <summary>E se a IA errar com um lead?</summary>
+          <summary>Por que preciso informar o meu acesso APVS?</summary>
+        <p>Para a IA fazer a cotação e gerar o link de vistoria em seu nome, direto no sistema APVS. Cada usuário usa o próprio acesso. Ele fica guardado com criptografia, e a senha nunca aparece na tela.</p>
+      </details>
+      <details>
+        <summary>E se a IA errar com um lead?</summary>
           <p>Você vê todas as conversas no painel, pode pausar a IA em qualquer lead e assumir na hora. Se algo foge do roteiro, como carro zero ou link de vistoria travado, o lead aparece na sua fila do dia.</p>
         </details>
         <details>
@@ -521,7 +543,7 @@ b,strong{font-weight:600}
         </details>
         <details>
           <summary>O que conta como conversa?</summary>
-          <p>Cada contato que a IA atende, seja quem chamou no seu WhatsApp ou quem você cadastrou na captação. É cobrada uma vez, quando a IA manda a primeira mensagem, mesmo que o contato não responda, e vale 30 dias, não importa quantas mensagens troquem. Depois dos 30 dias, só conta de novo se o contato voltar a falar e a IA voltar a atender (num remarketing, por exemplo). Mensagem automática sem resposta não gera nova cobrança.</p>
+          <p>Cada contato que a IA atende, uma vez a cada 30 dias, não importa quantas mensagens troquem. A regra completa está em <a href="#preco">Preço</a>, no item “Como a conversa é contada”.</p>
         </details>
         <details>
           <summary>E se o meu saldo acabar?</summary>
@@ -529,7 +551,7 @@ b,strong{font-weight:600}
         </details>
 <details>
 <summary>E os disparos pela API oficial do WhatsApp?</summary>
-<p>São opcionais. Se você usar, cada mensagem de disparo entregue é cobrada pela Meta, cerca de R$ 0,32 (valor da Meta, pode mudar), direto no cartão da sua conta da Meta (Business Manager). O Holanda IA não cobra, não repassa e não vende pacotes dessas mensagens, e elas não usam o seu saldo. Quando o lead responde, a IA continua a conversa normalmente.</p>
+<p>São opcionais. Se você usar, cada mensagem de disparo entregue é cobrada pela Meta, cerca de R$ 0,32 (valor da Meta, pode mudar), direto no cartão cadastrado na sua conta da Meta. O Holanda IA não cobra, não repassa e não vende pacotes dessas mensagens, e elas não usam o seu saldo. Quando o lead responde, a IA continua a conversa normalmente.</p>
 </details>
         <details>
           <summary>Número repetido ou errado conta?</summary>
@@ -551,6 +573,7 @@ b,strong{font-weight:600}
           <summary>Como pago?</summary>
           <p>Pela página segura do Asaas, com Pix, cartão ou boleto. Você paga só as conversas, com saldo pré-pago. Pix e cartão liberam na hora; boleto pode levar até 2 dias úteis. A recarga automática é só no cartão.</p>
         </details>
+        <p class="faq-fim">Ficou com alguma dúvida? <a href="https://wa.me/5511932110375?text=Oi!%20Vim%20pelo%20site%20do%20Holanda%20IA%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Fale com a gente no WhatsApp</a></p>
       </div>
     </div>
   </section>
@@ -558,7 +581,14 @@ b,strong{font-weight:600}
   <section class="claro final">
     <div class="wrap">
       <h2>Comece hoje.</h2>
-      <p class="lead">Crie a conta em 2 minutos, conecte seu WhatsApp, informe seu acesso APVS Brasil e APVS Truck, grave seus áudios e faça a primeira recarga: a IA começa a atender por você. O cadastro é grátis e não tem mensalidade: você paga só as conversas.</p>
+      <p class="lead">O cadastro é grátis e não tem mensalidade: você paga só as conversas.</p>
+      <ol class="comeco">
+        <li><b>Crie a conta</b><span>Leva 2 minutos</span></li>
+        <li><b>Conecte o WhatsApp</b><span>O de vendas, nunca o pessoal</span></li>
+        <li><b>Informe o acesso APVS</b><span>Brasil e Truck</span></li>
+        <li><b>Grave seus áudios</b><span>Uma vez só</span></li>
+        <li><b>Faça a primeira recarga</b><span>A partir de R$&nbsp;50, e a IA começa</span></li>
+      </ol>
       <a class="btn btn-cobre" href="https://app.holandaia.com.br/admin/painel/crm/cadastro">Cadastre-se grátis</a>
     </div>
   </section>
@@ -587,5 +617,11 @@ b,strong{font-weight:600}
   <span>Tirar dúvidas</span>
 </a>
 
+<script>
+/* no celular, o botão flutuante sai da frente das perguntas e do botão final */
+(function(){var b=document.querySelector('.wa-flutuante'),v=new Set();if(!b||!('IntersectionObserver' in window))return;
+var o=new IntersectionObserver(function(e){e.forEach(function(x){x.isIntersecting?v.add(x.target):v.delete(x.target)});b.classList.toggle('some',v.size>0)},{rootMargin:'-60% 0px 0px 0px'});
+document.querySelectorAll('.faq details,.final .btn').forEach(function(x){o.observe(x)})})();
+</script>
 </body>
 </html>
