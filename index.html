@@ -622,6 +622,14 @@ b,strong{font-weight:600}
 (function(){var b=document.querySelector('.wa-flutuante'),v=new Set();if(!b||!('IntersectionObserver' in window))return;
 var o=new IntersectionObserver(function(e){e.forEach(function(x){x.isIntersecting?v.add(x.target):v.delete(x.target)});b.classList.toggle('some',v.size>0)},{rootMargin:'-60% 0px 0px 0px'});
 document.querySelectorAll('.faq details,.final .btn').forEach(function(x){o.observe(x)})})();
+/* de onde a pessoa veio (?de=instagram): passa para o cadastro e para a primeira mensagem do WhatsApp */
+(function(){try{var q=new URLSearchParams(location.search),de=(q.get('de')||q.get('utm_source')||'').toLowerCase();
+de={ig:'instagram',fb:'facebook'}[de]||de;
+var F={instagram:'pelo Instagram',facebook:'pelo Facebook',anuncio:'pelo anúncio',indicacao:'por indicação'};
+if(!F[de])de='site';
+document.querySelectorAll('a[href*="/crm/cadastro"]').forEach(function(a){var u=new URL(a.href);u.searchParams.set('de',de);a.href=u});
+if(F[de])document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){a.href=a.href.replace(encodeURIComponent('pelo site do Holanda IA'),encodeURIComponent(F[de]))})
+}catch(e){}})();
 </script>
 </body>
 </html>
