@@ -312,6 +312,16 @@ b,strong{font-weight:600}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Holanda IA","legalName":"G de Holanda Melo Apoio Adm Ltda","taxID":"17.219.993/0001-90","url":"https://holandaia.com.br/","logo":"https://holandaia.com.br/icon-512.png","email":"contato@holandaia.com.br","address":{"@type":"PostalAddress","addressLocality":"Recife","addressRegion":"PE","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","telephone":"+55-11-93211-0375","contactType":"customer support","availableLanguage":"Portuguese"}}
 </script>
+<style>
+.fone{padding:12px;max-width:390px}.fone-topo{gap:9px;padding:4px 6px 11px}.fone-topo .nm{flex:1;min-width:0;font-weight:500;line-height:1.25}.fone-topo .ic{width:21px;height:21px;flex:none;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.9}.fone-topo .ic+.ic{margin-left:9px}
+.chat{background:#EFEAE2;padding:12px 12px 14px;gap:9px;font-size:14.5px;line-height:1.36}.chat .dia{align-self:center;background:#fff;color:#54656F;font-size:12px;padding:4px 11px;border-radius:8px;box-shadow:0 1px 1px rgba(11,20,26,.1)}
+.chat .msg{position:relative;max-width:84%;padding:6px 9px 7px;border-radius:9px;box-shadow:0 1px 1px rgba(11,20,26,.13);color:#111B21}.chat .msg.lead{max-width:84%;color:#111B21}.chat .msg.ia{background:#D9FDD3}.chat .msg p{margin:0 0 .85em;font-size:inherit;line-height:inherit;color:inherit}.chat .msg p:last-of-type{margin-bottom:0}.chat .msg b{font-weight:600}
+.chat .msg::before{content:"";position:absolute;top:0;width:9px;height:12px}.chat .msg.lead{border-top-left-radius:0}.chat .msg.lead::before{left:-8px;background:#fff;clip-path:polygon(0 0,100% 0,100% 100%)}.chat .msg.ia{border-top-right-radius:0}.chat .msg.ia::before{right:-8px;background:#D9FDD3;clip-path:polygon(0 0,100% 0,0 100%)}
+.chat .msg .h{display:flex;justify-content:flex-end;align-items:center;gap:4px;font-size:11.5px;color:#54656F;margin-top:1px}.chat .msg.lead .h{margin-left:14px}.tk{width:16px;height:10px;fill:none;stroke:#2A8FBD;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.chat .cot{width:84%}.corta{max-height:206px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}.corta.aberta{max-height:none;-webkit-mask-image:none;mask-image:none}.mais{border:0;background:none;padding:0 12px 0 0;min-height:44px;margin:-6px 0 -4px;font:inherit;color:#0B6B8F;cursor:pointer;text-align:left}.mais:focus-visible{outline:2px solid #9E5F31;outline-offset:-4px}
+.chat .cot>.h{margin-top:-31px;height:22px;pointer-events:none;padding-bottom:4px}.chat .audio{display:flex;align-items:center;gap:9px;width:84%;padding:8px 10px 5px}.audio .av{width:42px;height:42px;border-radius:50%;background:var(--cobre,#B9733F);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}.audio .pl{width:22px;height:22px;fill:#54656F;flex:none}.audio .ondas{flex:1;min-width:0}.audio .on{display:flex;align-items:center;justify-content:space-between;height:24px;position:relative}.audio .on i,.audio .on i::after{all:unset}.audio .on i{display:block;width:2px;border-radius:2px;background:#8FA79B;flex:none}.audio .on b{width:11px;height:11px;border-radius:50%;background:#2A8FBD;flex:none;margin-right:2px}.chat .audio .h{justify-content:space-between}.audio .h>span{display:inline-flex;align-items:center;gap:4px}
+@media (min-width:900px){.chat{max-height:560px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#B9B1A3 transparent;overscroll-behavior:auto}.chat>*{flex:none}}
+</style>
 </head>
 <body>
 
@@ -345,19 +355,26 @@ b,strong{font-weight:600}
       </div>
 
       <div>
-        <div class="fone" role="img" aria-label="Exemplo de conversa da IA no WhatsApp: o lead pede uma cotação, a IA pede a placa e envia a cotação com um áudio.">
-          <div class="fone-topo">
-            <div class="avatar">M</div>
-            <div>Marcos · APVS<small>online</small></div>
-          </div>
-          <div class="chat">
-            <div class="msg lead">Boa noite, quero uma cotação<span class="h">22:47</span></div>
-            <div class="msg ia">Boa noite! Aqui é o Marcos, consultor APVS 😃 Me passa a placa do seu veículo que eu já te mando os valores.<span class="h">22:47</span></div>
-            <div class="msg lead">ABC1D23<span class="h">22:48</span></div>
-            <div class="msg ia">Pronto! Segue a cotação do seu veículo, com a adesão e a parcela mensal.<span class="h">22:49</span></div>
-            <div class="msg ia audio"><i></i><span class="onda"></span><span class="h">1:12</span></div>
-          </div>
-          <p class="exemplo">Exemplo ilustrativo. O lead vê a sua foto e o seu nome e ouve os áudios que você gravou.</p>
+        <div class="fone" role="group" aria-label="Exemplo de conversa da IA no WhatsApp">
+        <div class="fone-topo">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          <div class="avatar">M</div>
+          <div class="nm">Marcos APVS<small>online</small></div>
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2.5"/><path d="M15 11l6-3.5v9L15 13"/></svg>
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l3 .8 1.3 4-2 1.7a12 12 0 005 5l1.8-2 4 1.3.8 3c0 1.700-1.500 3.200-3.300 3A16.500 16.500 0 013.600 6.800c-.2-1.800 1.300-3.300 3-3.300z"/></svg>
+        </div>
+        <div class="chat" tabindex="0" role="region" aria-label="Mensagens do exemplo">
+          <span class="dia">Hoje</span>
+          <div class="msg lead">Boa noite, quero uma cotação<span class="h">22:47</span></div>
+          <div class="msg ia"><p>Boa noite, João.</p><p>Tudo bom? 😃</p><p>Sou <b>Marcos da APVS</b>.</p><p>A empresa te enviou o meu contato referente à <b>proteção para o seu veículo</b>.</p><p><b>Já fechou algum seguro?</b></p><span class="h">22:47<svg class="tk" viewBox="0 0 18 11" aria-hidden="true"><path d="M1 6l3.4 3.6L11.6 1M7.4 8.6l1 1L16.4 1"/></svg></span></div>
+          <div class="msg lead">Ainda não<span class="h">22:48</span></div>
+          <div class="msg ia"><p>Me envia, por favor, a sua <b>placa</b> João.</p><p>Que já te mando a <b>cotação detalhada</b>. 👍😉</p><span class="h">22:48<svg class="tk" viewBox="0 0 18 11" aria-hidden="true"><path d="M1 6l3.4 3.6L11.6 1M7.4 8.6l1 1L16.4 1"/></svg></span></div>
+          <div class="msg lead">ABC1D23<span class="h">22:49</span></div>
+          <div class="msg ia cot"><div class="corta" id="cot"><p><b>Placa:</b> ABC1D23<br><b>Marca/Modelo:</b> FIAT ARGO DRIVE 1.0<br><b>Ano/Modelo:</b> 2022/2023<br><b>Valor:</b> R$ 62.340,00</p><p><b>PROTEÇÃO PATRIMONIAL:</b></p><p>-ROUBO <b>OK</b><br>-FURTO <b>OK</b><br>-INCÊNDIO <b>OK</b><br>-COLISÃO <b>OK</b><br>-PERDA TOTAL <b>OK</b><br>-QUEDA DE ARVORE <b>OK</b><br>-ENCHENTE E ALAGAMENTO <b>OK</b><br>-CHUVA DE GRANIZO <b>OK</b><br>-DANOS TERCEIROS <b>OK</b><br>-PROTEÇÃO DOS VIDROS <b>OK</b><br>-CARRO RESERVA <b>OK</b><br>-RASTREADOR <b>OK</b></p><p><b>ASSISTÊNCIA 24H:</b></p><p>-REBOQUE DE VEÍCULO <b>OK</b><br>-SOCORRO ELÉTRICO <b>OK</b><br>-SOCORRO MECÂNICO <b>OK</b><br>-CHAVEIRO <b>OK</b><br>-TROCA DE PNEU <b>OK</b><br>-FALTA DE COMBUSTÍVEL <b>OK</b><br>-TÁXI OU APLICATIVO <b>OK</b><br>-HOTEL <b>OK</b><br>-ASSISTÊNCIA FUNERÁRIA <b>OK</b><br>-ASSISTÊNCIA PET <b>OK</b><br>-ASSISTÊNCIA RESIDENCIAL <b>OK</b></p><p><b>Adesão:</b> R$ 660,00<br><b>Parcelas:</b> 11 x R$ 243,90</p></div><button type="button" class="mais" aria-controls="cot" aria-expanded="false" onclick="var c=this.previousElementSibling,a=c.classList.toggle('aberta');this.setAttribute('aria-expanded',a);this.textContent=a?'Ler menos':'Ler mais'">Ler mais</button><span class="h">22:51<svg class="tk" viewBox="0 0 18 11" aria-hidden="true"><path d="M1 6l3.4 3.6L11.6 1M7.4 8.6l1 1L16.4 1"/></svg></span></div>
+          <div class="msg ia"><p>Vamos <b>fazer o seguro</b>, João? 😃</p><span class="h">22:51<svg class="tk" viewBox="0 0 18 11" aria-hidden="true"><path d="M1 6l3.4 3.6L11.6 1M7.4 8.6l1 1L16.4 1"/></svg></span></div>
+          <div class="msg ia audio" role="img" aria-label="Áudio gravado pelo consultor, 1 minuto e 12 segundos"><span class="av">M</span><svg class="pl" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg><span class="ondas"><span class="on"><b></b><i style="height:4px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:9px"></i><i style="height:15px"></i><i style="height:18px"></i><i style="height:11px"></i><i style="height:6px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:20px"></i><i style="height:13px"></i><i style="height:8px"></i><i style="height:5px"></i><i style="height:9px"></i><i style="height:14px"></i><i style="height:17px"></i><i style="height:12px"></i><i style="height:7px"></i><i style="height:4px"></i><i style="height:8px"></i><i style="height:13px"></i><i style="height:19px"></i><i style="height:15px"></i><i style="height:10px"></i><i style="height:6px"></i><i style="height:9px"></i><i style="height:12px"></i><i style="height:7px"></i><i style="height:4px"></i></span><span class="h"><span>1:12</span><span>22:52<svg class="tk" viewBox="0 0 18 11" aria-hidden="true"><path d="M1 6l3.4 3.6L11.6 1M7.4 8.6l1 1L16.4 1"/></svg></span></span></span></div>
+        </div>
+        <p class="exemplo">Conversa de exemplo, com o texto que a IA usa. Os valores mudam para cada veículo. O lead vê a sua foto e o seu nome e ouve os áudios que você gravou.</p>
         </div>
       </div>
     </div>
@@ -382,7 +399,7 @@ b,strong{font-weight:600}
 <p class="lead">A IA atende pelo seu próprio WhatsApp: o lead vê a sua foto e o seu nome, e ela se apresenta com o seu primeiro nome. Você grava os áudios uma vez só, e a IA usa sempre, na etapa certa.</p>
 <ul class="voz-itens">
 <li><b>Seu WhatsApp</b>Sua foto e seu nome de perfil</li>
-<li><b>Seu nome</b>“Aqui é o Marcos, consultor APVS”</li>
+<li><b>Seu nome</b>“Sou Marcos da APVS”</li>
 <li><b>Sua voz</b>Gravada uma vez, usada em toda conversa, sem voz de robô</li>
 </ul>
 <div class="aviso-wa" role="note" style="margin-top:24px;padding:16px 18px;border-radius:14px;background:#FBEFE6;border:1px solid #E7C9AE;color:#2A2452;font-size:15px;line-height:1.55">
